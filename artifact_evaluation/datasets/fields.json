@@ -1,0 +1,143 @@
+[
+  {
+    "dataset_id": "cesm-atm-cldhgh",
+    "source_url": "https://raw.githubusercontent.com/szcompressor/cusz-sample-data/b9f65d3f869e761959aa2e6fbc05989b25df39a1/cesm-CLDHGH-3600x1800.tgz",
+    "source_sha256": "f30f45bdbefa65023b569337d1bf7b3cefb8774942e4f2885768a4af12a07b1d",
+    "source_bytes": 22690408,
+    "publication_requirements": "Cite SDRBench and the originating science source; acknowledge ECP/CODAR as requested by SDRBench; verify publication conditions before distributing data.",
+    "terms_status": "public_benchmark_download_without_explicit_dataset_license",
+    "shape": [
+      3600,
+      1800
+    ],
+    "dtype": "binary32le",
+    "fields": [
+      {
+        "name": "cesm_atm_cldhgh_frame0000",
+        "member": "cesm-CLDHGH-3600x1800",
+        "field_sha256": "2f05bb17391c00a6d5948ef062537fafd44b27fc09e47c06c3f0112718be65d8",
+        "field_bytes": 25920000,
+        "selection": {
+          "policy": "value_independent_centered_contiguous",
+          "start_sample": 3237952,
+          "sample_count": 4096
+        },
+        "view_sha256": "c57e69eb58d08fcd45afe4779729c57726e27c6f2b8601ae99d5c260dbea4149"
+      }
+    ]
+  },
+  {
+    "dataset_id": "hurricane-isabel-cloud-f48",
+    "source_url": "https://raw.githubusercontent.com/szcompressor/cusz-sample-data/b9f65d3f869e761959aa2e6fbc05989b25df39a1/hurr-CLOUDf48-500x500x100.tgz",
+    "source_sha256": "d9cc6ad21b3b3e4b6187c92d8c0a6c893104b3285b26920c2e1d25630b253b48",
+    "source_bytes": 11775348,
+    "publication_requirements": "Cite SDRBench and attribute the NCAR/MMM and SCD Hurricane Isabel simulation/data processing sources; verify current publication conditions before distributing data.",
+    "terms_status": "public_benchmark_download_without_explicit_dataset_license",
+    "shape": [
+      500,
+      500,
+      100
+    ],
+    "dtype": "binary32le",
+    "fields": [
+      {
+        "name": "hurricane_isabel_cloud_f48_frame0000",
+        "member": "hurr-CLOUDf48-500x500x100",
+        "field_sha256": "c0300b207e87948f183226a0fb93d83924946ae34ae53015d7bfb667724d5000",
+        "field_bytes": 100000000,
+        "selection": {
+          "policy": "value_independent_centered_contiguous",
+          "start_sample": 12497952,
+          "sample_count": 4096
+        },
+        "view_sha256": "eda4de984c7b1d955039482a901226452be11508d5c2afa18816cf7f6e931b67"
+      }
+    ]
+  },
+  {
+    "dataset_id": "exaalt-dataset1",
+    "source_url": "https://g-d0cd3f.fd635.8443.data.globus.org/raw-data/EXAALT/SDRBENCH-EXAALT-2869440.tar.gz",
+    "source_sha256": "d2b15fa48b854066d768efc412e00f5101b5f60837b2267bb2036761cd30e630",
+    "source_bytes": 62405099,
+    "publication_requirements": "Cite SDRBench, acknowledge the EXAALT team and ECP/CODAR, and retain the LA-UR-18-25670 release identifier.",
+    "terms_status": "approved_for_unlimited_release_LA-UR-18-25670",
+    "shape": [
+      2869440
+    ],
+    "dtype": "binary32le",
+    "fields": [
+      {
+        "name": "exaalt_xx_frame0000",
+        "member": "xx.f32",
+        "field_sha256": "ba223cb24eece46711f4c9acf83ae4e6ec37669e8c879e70867c2bea7068f5a6",
+        "field_bytes": 11477760,
+        "selection": {
+          "policy": "value_independent_centered_contiguous",
+          "start_sample": 1432672,
+          "sample_count": 4096
+        },
+        "view_sha256": "eea088a42420bc8fbc5dcc2edb94ddcd607e51aa99f6303f8f038071152d3fc5"
+      },
+      {
+        "name": "exaalt_yy_frame0000",
+        "member": "yy.f32",
+        "field_sha256": "51541e1ae9e7a4dbffd7ba54821f513789930f1e98bb31a4063d7ffe38210308",
+        "field_bytes": 11477760,
+        "selection": {
+          "policy": "value_independent_centered_contiguous",
+          "start_sample": 1432672,
+          "sample_count": 4096
+        },
+        "view_sha256": "21ba133adab6fac37407c40f6fbfe3fd94196983b11aa0a6896a8e75a7f1b406"
+      },
+      {
+        "name": "exaalt_zz_frame0000",
+        "member": "zz.f32",
+        "field_sha256": "3fe0ba131760bf547770083926481aabe9734ad2959ed4468ce21dd08b548133",
+        "field_bytes": 11477760,
+        "selection": {
+          "policy": "value_independent_centered_contiguous",
+          "start_sample": 1432672,
+          "sample_count": 4096
+        },
+        "view_sha256": "e7705f3ddb8c22c567869712aa21e225a7c0bdd54a586fab74e9301f7c43bfed"
+      },
+      {
+        "name": "exaalt_vx_frame0000",
+        "member": "vx.f32",
+        "field_sha256": "c4794e65e9f51444241806dc4a77f19ec1fdc36c4d485b07901dd1cad209dd35",
+        "field_bytes": 11477760,
+        "selection": {
+          "policy": "value_independent_centered_contiguous",
+          "start_sample": 1432672,
+          "sample_count": 4096
+        },
+        "view_sha256": "ecbb9d0d074e58b2b57dd04a6141a787d6380b26e61616734636f1740d4927d8"
+      },
+      {
+        "name": "exaalt_vy_frame0000",
+        "member": "vy.f32",
+        "field_sha256": "c0cb3ac89c607bbdfe64c2263db041ac0c82174e928483424bbff928d144f794",
+        "field_bytes": 11477760,
+        "selection": {
+          "policy": "value_independent_centered_contiguous",
+          "start_sample": 1432672,
+          "sample_count": 4096
+        },
+        "view_sha256": "8cf4fd800f8b560f2aa0bca4b430ae4937075101af73c10eeab99bc5c2b1104c"
+      },
+      {
+        "name": "exaalt_vz_frame0000",
+        "member": "vz.f32",
+        "field_sha256": "5b2d9e1a4433425568d400cfab383866725eca12ab78d865f09daeb2e49be72c",
+        "field_bytes": 11477760,
+        "selection": {
+          "policy": "value_independent_centered_contiguous",
+          "start_sample": 1432672,
+          "sample_count": 4096
+        },
+        "view_sha256": "be9ad9ea8c8bda7c3604c190cca55907696e16ab6d1096c2f0da023ffd4680f5"
+      }
+    ]
+  }
+]

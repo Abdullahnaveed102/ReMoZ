@@ -1,0 +1,6 @@
+request,winner,wins
+bounded_e1_ratio,lz4:opaque_byte8,4
+bounded_e1_ratio,qsm:uint16,28
+exact_ratio,boh:uint16,20
+exact_ratio,lz4:opaque_byte8,8
+exact_ratio,zxi1:uint16,4

@@ -1,0 +1,66 @@
+// Provisional ordered words and optional sorted replacements share one RAM.
+// Nothing is released until the parent supplies a seal AND the final word CRC
+// agrees. A seal with an incomplete fill or a bad address refuses the frame.
+// Interface contract: begin, zero or more writes, seal, read words, retire.
+// Abort discards a live transaction with no terminal receipt. Abort is not
+// intended as rollback of a frame that was already sealed and emitted.
+@@module-header@@
+ input clock,input reset,input cancel,
+ input start_valid,output start_ready,input [12:0] start_words,input [31:0] start_crc,
+ input wr_valid,output wr_ready,input wr_patch,input [12:0] wr_addr,input [31:0] wr_word,
+ input seal_valid,output seal_ready,
+ output out_valid,input out_ready,output [31:0] out_word,output out_first,output out_last,
+ output status_valid,input status_ready,output status_ok);
+ localparam IDLE=0,FILL=1,SCAN0=2,SCAN=3,READ0=4,EMIT=5,STAT=6;
+ reg[2:0] state;reg[12:0] n,filled,pos,previous;reg patched,invalid,ok;
+@@memory-declaration@@
+ function [31:0] crcbyte(input[31:0] acc,input[7:0] x);
+   integer j;reg[31:0] c;begin c=acc^{24'd0,x};for(j=0;j<8;j=j+1)c=(c>>1)^(32'hedb88320&{32{c[0]}});crcbyte=c;end
+ endfunction
+ function [31:0] crcword(input[31:0] a,input[31:0] x);
+   begin crcword=crcbyte(crcbyte(crcbyte(crcbyte(a,x[7:0]),x[15:8]),x[23:16]),x[31:24]);end
+ endfunction
+ assign start_ready=state==IDLE&&!reset&&!cancel;
+ assign wr_ready=state==FILL&&!reset&&!cancel;
+ // A simultaneously offered write is taken first. Hold seal until accepted.
+ assign seal_ready=wr_ready&&!wr_valid;
+ assign out_valid=state==EMIT&&!reset&&!cancel;assign out_word=q;assign out_first=pos==0;assign out_last=pos+13'd1==n;
+ assign status_valid=state==STAT&&!reset&&!cancel;assign status_ok=ok;
+ wire w=wr_valid&&wr_ready;
+ wire legal=wr_addr<n&&(wr_patch?(filled==n&&(!patched||wr_addr>previous)):(!patched&&wr_addr==filled));
+ wire scan=state==SCAN;wire[31:0] next_crc=crcword(rolling,scan?q:wr_word);
+@@memory-access@@
+  if(reset||cancel)begin state<=IDLE;ok<=0;end
+  else case(state)
+   IDLE:if(start_valid&&start_ready)begin
+    state<=start_words==0||start_words>@@capacity@@?STAT:FILL;ok<=0;invalid<=0;patched<=0;previous<=0;@@checkpoint-start@@
+    n<=start_words;expected<=start_crc;filled<=0;pos<=0;rolling<=~32'b0;
+   end
+   FILL:begin
+    if(w)begin
+     if(!legal)invalid<=1;
+     else if(!invalid)begin
+      if(wr_patch)begin patched<=1;previous<=wr_addr;@@checkpoint-patch@@end
+      else begin filled<=filled+1'b1;rolling<=next_crc;@@checkpoint-fill@@end
+     end
+    end
+    if(seal_valid&&seal_ready)begin
+     pos<=0;
+     if(invalid||filled!=n)begin ok<=0;state<=STAT;end
+     else if(patched)begin @@checkpoint-seal@@state<=SCAN0;end
+     else if((~rolling)==expected)begin ok<=1;state<=READ0;end
+     else begin ok<=0;state<=STAT;end
+    end
+   end
+   SCAN0:state<=SCAN;
+   SCAN:begin rolling<=next_crc;
+    if(pos+13'd1==n)begin pos<=0;ok<=(~next_crc)==expected;state<=((~next_crc)==expected)?READ0:STAT;end
+    else pos<=pos+1'b1;
+   end
+   READ0:state<=EMIT;
+   EMIT:if(out_ready)begin if(out_last)state<=STAT;else pos<=pos+1'b1;end
+   STAT:if(status_ready)state<=IDLE;
+   default:state<=IDLE;
+  endcase
+ end
+endmodule

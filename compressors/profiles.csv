@@ -1,0 +1,66 @@
+codec,datatype,fidelity,profile,scope
+alp,ieee_binary32,exact,representative,ALP1 project container; decimal/ALP-RD; factor indices0..9
+bdp,sint16,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+bdp,sint32,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+bdp,sint8,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+bdp,uint16,exact,representative,
+bdp,uint32,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+bdp,uint8,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+boh,sint16,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+boh,sint32,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+boh,sint8,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+boh,uint16,exact,representative,
+boh,uint32,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+boh,uint8,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+bol1,ieee_binary32,bounded,representative,
+ccsds121,uint16,exact,representative,block64 RSI1; Basic k0..13/no-compression; no Zero-Block/Second-Extension
+ccsds121,uint32,exact,typed,"{""block_samples"": 64, ""kind"": ""frame_samples"", ""max_blocks"": 64, ""samples"": 4096}"
+ccsds121,uint8,exact,typed,"{""block_samples"": 64, ""kind"": ""frame_samples"", ""max_blocks"": 64, ""samples"": 4096}"
+hpez,ieee_binary32,bounded,representative,FP32 16x16 Q2; software-selected predictor schedule; project container plus AMD Zstd
+lz4,bfloat16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
+lz4,ieee_binary16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
+lz4,ieee_binary32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
+lz4,opaque_byte8,exact,representative,legal raw blocks inside project envelope; token choices may differ
+lz4,sint16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
+lz4,sint32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
+lz4,sint8,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 4096}"
+lz4,uint16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
+lz4,uint32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
+lz4,uint8,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 4096}"
+mgard,ieee_binary32,bounded,representative,FP32 uniform1D64 L-infinity; project container plus AMD Zstd
+peh,sint16,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+peh,sint32,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+peh,sint8,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+peh,uint16,bounded,representative,
+peh,uint32,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+peh,uint8,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+qsm,uint16,bounded,representative,
+qsm,uint32,bounded,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+qsm,uint8,bounded,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+snappy,bfloat16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
+snappy,ieee_binary16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
+snappy,ieee_binary32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
+snappy,opaque_byte8,exact,representative,legal raw tags inside project envelope; token choices may differ
+snappy,sint16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
+snappy,sint32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
+snappy,sint8,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 4096}"
+snappy,uint16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
+snappy,uint32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
+snappy,uint8,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 4096}"
+sperr,ieee_binary32,bounded,representative,FP32 16x16 PWE; official v0.8.5 stream
+spm,sint16,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+spm,sint32,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+spm,sint8,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+spm,uint16,exact,representative,
+spm,uint32,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+spm,uint8,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+streamvbyte,uint16,exact,representative,upstream control/data stream inside project envelope
+streamvbyte,uint32,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+sz3,ieee_binary32,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
+sz3,sint32,bounded,representative,SInt32 interpolation; <=49 symbols; <=32768 staged bytes; AMD RFC8878 Zstd
+szp,ieee_binary32,bounded,representative,current accepted frames preserve selected upstream bytes; exact final-bound rejection
+szx,ieee_binary32,bounded,representative,current accepted frames preserve selected upstream bytes; exact final-bound rejection
+zfp,sint32,exact,representative,
+zxi1,uint16,exact,representative,
+zxi1,uint32,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+zxi1,uint8,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"

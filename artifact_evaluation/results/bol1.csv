@@ -1,0 +1,5 @@
+configured_bound_label,sample_count,source_bytes,encoded_bytes,numeric_blocks,raw_blocks,total_blocks,exact_bound_pass,encoder_total_cycles,inverse_total_cycles
+1e-3,28672,114688,60890,426,22,448,true,3188563,934569
+1e-2,28672,114688,48157,443,5,448,true,3238919,865683
+1e-1,28672,114688,36729,447,1,448,true,3247082,772608
+1.0,28672,114688,25204,448,0,448,true,3241754,683027

@@ -1,0 +1,5 @@
+dataset,timing_boundary,iterative_host_logical_GBps_mean,pipelined_multiply_host_logical_GBps_mean
+cesm,resident,0.010052333,0.020355333
+cesm,pcie_inclusive,0.009791667,0.019325667
+hurricane,resident,0.015474000,0.020745000
+hurricane,pcie_inclusive,0.014912333,0.019739333

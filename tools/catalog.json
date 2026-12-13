@@ -1,0 +1,1747 @@
+{
+  "costs": {
+    "u280": {
+      "alp:ieee_binary32": {
+        "luts": 18350.0,
+        "ffs": 11697.0,
+        "bram_tiles": 5.0,
+        "dsps": 0.0,
+        "uram": 1.0
+      },
+      "bdp:sint16": {
+        "luts": 8308.0,
+        "ffs": 17946.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:sint32": {
+        "luts": 15057.0,
+        "ffs": 33536.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:sint8": {
+        "luts": 4940.0,
+        "ffs": 10119.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:uint16": {
+        "luts": 7971.0,
+        "ffs": 17926.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:uint32": {
+        "luts": 14226.0,
+        "ffs": 33525.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:uint8": {
+        "luts": 4819.0,
+        "ffs": 10117.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "boh:sint16": {
+        "luts": 59134.0,
+        "ffs": 91812.0,
+        "bram_tiles": 9.5,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
+      "boh:sint8": {
+        "luts": 47344.0,
+        "ffs": 73838.0,
+        "bram_tiles": 5.5,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
+      "boh:uint16": {
+        "luts": 63162.0,
+        "ffs": 91824.0,
+        "bram_tiles": 9.5,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
+      "boh:uint32": {
+        "luts": 26221.0,
+        "ffs": 47497.0,
+        "bram_tiles": 18.0,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
+      "boh:uint8": {
+        "luts": 47344.0,
+        "ffs": 73838.0,
+        "bram_tiles": 5.5,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
+      "bol1:ieee_binary32": {
+        "luts": 16115.0,
+        "ffs": 12796.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "ccsds121:uint16": {
+        "luts": 2297.0,
+        "ffs": 2308.0,
+        "bram_tiles": 0.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "ccsds121:uint32": {
+        "luts": 3289.0,
+        "ffs": 3071.0,
+        "bram_tiles": 0.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "ccsds121:uint8": {
+        "luts": 1774.0,
+        "ffs": 1787.0,
+        "bram_tiles": 0.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "hpez:ieee_binary32": {
+        "luts": 89155.0,
+        "ffs": 80333.0,
+        "bram_tiles": 75.5,
+        "dsps": 34.0,
+        "uram": 13.0
+      },
+      "lz4:bfloat16": {
+        "luts": 4117.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:ieee_binary16": {
+        "luts": 4117.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:ieee_binary32": {
+        "luts": 4119.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:opaque_byte8": {
+        "luts": 4135.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:sint16": {
+        "luts": 4117.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:sint32": {
+        "luts": 4119.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:sint8": {
+        "luts": 4121.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:uint16": {
+        "luts": 4117.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:uint32": {
+        "luts": 4119.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:uint8": {
+        "luts": 4121.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "mgard:ieee_binary32": {
+        "luts": 124092.0,
+        "ffs": 102362.0,
+        "bram_tiles": 61.5,
+        "dsps": 8.0,
+        "uram": 13.0
+      },
+      "peh:sint16": {
+        "luts": 20710.0,
+        "ffs": 21250.0,
+        "bram_tiles": 20.0,
+        "dsps": 5.0,
+        "uram": 0.0
+      },
+      "peh:sint32": {
+        "luts": 21033.0,
+        "ffs": 21752.0,
+        "bram_tiles": 30.0,
+        "dsps": 6.0,
+        "uram": 0.0
+      },
+      "peh:sint8": {
+        "luts": 20508.0,
+        "ffs": 21147.0,
+        "bram_tiles": 15.0,
+        "dsps": 4.0,
+        "uram": 0.0
+      },
+      "peh:uint16": {
+        "luts": 20738.0,
+        "ffs": 21272.0,
+        "bram_tiles": 20.0,
+        "dsps": 5.0,
+        "uram": 0.0
+      },
+      "peh:uint32": {
+        "luts": 20916.0,
+        "ffs": 21752.0,
+        "bram_tiles": 30.0,
+        "dsps": 6.0,
+        "uram": 0.0
+      },
+      "peh:uint8": {
+        "luts": 20445.0,
+        "ffs": 21123.0,
+        "bram_tiles": 15.0,
+        "dsps": 4.0,
+        "uram": 0.0
+      },
+      "qsm:uint16": {
+        "luts": 16913.0,
+        "ffs": 47793.0,
+        "bram_tiles": 0.0,
+        "dsps": 18.0,
+        "uram": 0.0
+      },
+      "qsm:uint32": {
+        "luts": 30204.0,
+        "ffs": 91492.0,
+        "bram_tiles": 0.0,
+        "dsps": 18.0,
+        "uram": 0.0
+      },
+      "qsm:uint8": {
+        "luts": 10098.0,
+        "ffs": 25892.0,
+        "bram_tiles": 0.0,
+        "dsps": 16.0,
+        "uram": 0.0
+      },
+      "snappy:bfloat16": {
+        "luts": 4606.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:ieee_binary16": {
+        "luts": 4606.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:ieee_binary32": {
+        "luts": 4604.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:opaque_byte8": {
+        "luts": 4532.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:sint16": {
+        "luts": 4606.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:sint32": {
+        "luts": 4604.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:sint8": {
+        "luts": 4603.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:uint16": {
+        "luts": 4606.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:uint32": {
+        "luts": 4604.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:uint8": {
+        "luts": 4603.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "sperr:ieee_binary32": {
+        "luts": 82927.0,
+        "ffs": 53690.0,
+        "bram_tiles": 12.5,
+        "dsps": 120.0,
+        "uram": 0.0
+      },
+      "spm:sint16": {
+        "luts": 5018.0,
+        "ffs": 14398.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:sint32": {
+        "luts": 8502.0,
+        "ffs": 26803.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:sint8": {
+        "luts": 3199.0,
+        "ffs": 8217.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:uint16": {
+        "luts": 5018.0,
+        "ffs": 14398.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:uint32": {
+        "luts": 8502.0,
+        "ffs": 26803.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:uint8": {
+        "luts": 3199.0,
+        "ffs": 8217.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "streamvbyte:uint16": {
+        "luts": 1907.0,
+        "ffs": 1828.0,
+        "bram_tiles": 4.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "streamvbyte:uint32": {
+        "luts": 2544.0,
+        "ffs": 1828.0,
+        "bram_tiles": 4.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "sz3:ieee_binary32": {
+        "luts": 74420.0,
+        "ffs": 83072.0,
+        "bram_tiles": 118.0,
+        "dsps": 4.0,
+        "uram": 13.0
+      },
+      "sz3:sint32": {
+        "luts": 67506.0,
+        "ffs": 78449.0,
+        "bram_tiles": 118.0,
+        "dsps": 8.0,
+        "uram": 13.0
+      },
+      "szp:ieee_binary32": {
+        "luts": 24536.0,
+        "ffs": 32374.0,
+        "bram_tiles": 0.0,
+        "dsps": 11.0,
+        "uram": 0.0
+      },
+      "szx:ieee_binary32": {
+        "luts": 18417.0,
+        "ffs": 22045.0,
+        "bram_tiles": 2.5,
+        "dsps": 0.0,
+        "uram": 2.0
+      },
+      "zfp:sint32": {
+        "luts": 6159.0,
+        "ffs": 3813.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "zxi1:uint16": {
+        "luts": 8585.0,
+        "ffs": 22256.0,
+        "bram_tiles": 0.0,
+        "dsps": 32.0,
+        "uram": 0.0
+      },
+      "zxi1:uint32": {
+        "luts": 15574.0,
+        "ffs": 40550.0,
+        "bram_tiles": 0.0,
+        "dsps": 32.0,
+        "uram": 0.0
+      },
+      "zxi1:uint8": {
+        "luts": 6631.0,
+        "ffs": 13086.0,
+        "bram_tiles": 0.0,
+        "dsps": 32.0,
+        "uram": 0.0
+      }
+    },
+    "v80": {
+      "alp:ieee_binary32": {
+        "luts": 18873.0,
+        "ffs": 12881.0,
+        "bram_tiles": 5.0,
+        "dsps": 0.0,
+        "uram": 1.0
+      },
+      "bdp:sint16": {
+        "luts": 11323.0,
+        "ffs": 19213.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:sint32": {
+        "luts": 17662.0,
+        "ffs": 35539.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:sint8": {
+        "luts": 6209.0,
+        "ffs": 10866.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:uint16": {
+        "luts": 11547.0,
+        "ffs": 19087.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:uint32": {
+        "luts": 18317.0,
+        "ffs": 35674.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:uint8": {
+        "luts": 6167.0,
+        "ffs": 10811.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "boh:sint16": {
+        "luts": 63052.0,
+        "ffs": 92572.0,
+        "bram_tiles": 9.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "boh:sint32": {
+        "luts": 29847.0,
+        "ffs": 48084.0,
+        "bram_tiles": 18.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "boh:sint8": {
+        "luts": 55726.0,
+        "ffs": 75148.0,
+        "bram_tiles": 5.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "boh:uint16": {
+        "luts": 68573.0,
+        "ffs": 92628.0,
+        "bram_tiles": 9.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "boh:uint32": {
+        "luts": 29792.0,
+        "ffs": 48079.0,
+        "bram_tiles": 18.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "boh:uint8": {
+        "luts": 55559.0,
+        "ffs": 75078.0,
+        "bram_tiles": 5.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "bol1:ieee_binary32": {
+        "luts": 18838.0,
+        "ffs": 13199.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "ccsds121:uint16": {
+        "luts": 3072.0,
+        "ffs": 2399.0,
+        "bram_tiles": 0.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "ccsds121:uint32": {
+        "luts": 4165.0,
+        "ffs": 3165.0,
+        "bram_tiles": 0.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "ccsds121:uint8": {
+        "luts": 2193.0,
+        "ffs": 1875.0,
+        "bram_tiles": 0.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "hpez:ieee_binary32": {
+        "luts": 92233.0,
+        "ffs": 82874.0,
+        "bram_tiles": 51.5,
+        "dsps": 27.0,
+        "uram": 15.0
+      },
+      "lz4:bfloat16": {
+        "luts": 5466.0,
+        "ffs": 3929.0,
+        "bram_tiles": 26.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:ieee_binary16": {
+        "luts": 5466.0,
+        "ffs": 3929.0,
+        "bram_tiles": 26.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:ieee_binary32": {
+        "luts": 5492.0,
+        "ffs": 3957.0,
+        "bram_tiles": 26.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:opaque_byte8": {
+        "luts": 5500.0,
+        "ffs": 3956.0,
+        "bram_tiles": 26.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:sint16": {
+        "luts": 5466.0,
+        "ffs": 3929.0,
+        "bram_tiles": 26.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:sint32": {
+        "luts": 5492.0,
+        "ffs": 3957.0,
+        "bram_tiles": 26.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:sint8": {
+        "luts": 5506.0,
+        "ffs": 3957.0,
+        "bram_tiles": 26.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:uint16": {
+        "luts": 5466.0,
+        "ffs": 3929.0,
+        "bram_tiles": 26.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:uint32": {
+        "luts": 5492.0,
+        "ffs": 3957.0,
+        "bram_tiles": 26.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:uint8": {
+        "luts": 5506.0,
+        "ffs": 3957.0,
+        "bram_tiles": 26.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "mgard:ieee_binary32": {
+        "luts": 130514.0,
+        "ffs": 104181.0,
+        "bram_tiles": 43.0,
+        "dsps": 5.0,
+        "uram": 15.0
+      },
+      "peh:sint16": {
+        "luts": 24562.0,
+        "ffs": 22355.0,
+        "bram_tiles": 20.0,
+        "dsps": 5.0,
+        "uram": 0.0
+      },
+      "peh:sint32": {
+        "luts": 24672.0,
+        "ffs": 22767.0,
+        "bram_tiles": 30.0,
+        "dsps": 6.0,
+        "uram": 0.0
+      },
+      "peh:sint8": {
+        "luts": 24114.0,
+        "ffs": 22266.0,
+        "bram_tiles": 15.0,
+        "dsps": 4.0,
+        "uram": 0.0
+      },
+      "peh:uint16": {
+        "luts": 24549.0,
+        "ffs": 22400.0,
+        "bram_tiles": 20.0,
+        "dsps": 5.0,
+        "uram": 0.0
+      },
+      "peh:uint32": {
+        "luts": 24421.0,
+        "ffs": 22748.0,
+        "bram_tiles": 30.0,
+        "dsps": 6.0,
+        "uram": 0.0
+      },
+      "peh:uint8": {
+        "luts": 24229.0,
+        "ffs": 21960.0,
+        "bram_tiles": 15.0,
+        "dsps": 4.0,
+        "uram": 0.0
+      },
+      "qsm:uint16": {
+        "luts": 19024.0,
+        "ffs": 48478.0,
+        "bram_tiles": 0.0,
+        "dsps": 14.0,
+        "uram": 0.0
+      },
+      "qsm:uint32": {
+        "luts": 33556.0,
+        "ffs": 93607.0,
+        "bram_tiles": 0.0,
+        "dsps": 18.0,
+        "uram": 0.0
+      },
+      "qsm:uint8": {
+        "luts": 11804.0,
+        "ffs": 26306.0,
+        "bram_tiles": 0.0,
+        "dsps": 12.0,
+        "uram": 0.0
+      },
+      "snappy:bfloat16": {
+        "luts": 6181.0,
+        "ffs": 4475.0,
+        "bram_tiles": 25.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:ieee_binary16": {
+        "luts": 6181.0,
+        "ffs": 4475.0,
+        "bram_tiles": 25.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:ieee_binary32": {
+        "luts": 6187.0,
+        "ffs": 4474.0,
+        "bram_tiles": 25.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:opaque_byte8": {
+        "luts": 6190.0,
+        "ffs": 4467.0,
+        "bram_tiles": 25.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:sint16": {
+        "luts": 6181.0,
+        "ffs": 4475.0,
+        "bram_tiles": 25.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:sint32": {
+        "luts": 6187.0,
+        "ffs": 4474.0,
+        "bram_tiles": 25.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:sint8": {
+        "luts": 6208.0,
+        "ffs": 4479.0,
+        "bram_tiles": 25.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:uint16": {
+        "luts": 6181.0,
+        "ffs": 4475.0,
+        "bram_tiles": 25.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:uint32": {
+        "luts": 6187.0,
+        "ffs": 4474.0,
+        "bram_tiles": 25.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:uint8": {
+        "luts": 6208.0,
+        "ffs": 4479.0,
+        "bram_tiles": 25.0,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "sperr:ieee_binary32": {
+        "luts": 92445.0,
+        "ffs": 57188.0,
+        "bram_tiles": 12.5,
+        "dsps": 95.0,
+        "uram": 0.0
+      },
+      "spm:sint16": {
+        "luts": 6341.0,
+        "ffs": 14791.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:sint32": {
+        "luts": 10630.0,
+        "ffs": 27276.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:sint8": {
+        "luts": 4072.0,
+        "ffs": 8462.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:uint16": {
+        "luts": 6341.0,
+        "ffs": 14790.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:uint32": {
+        "luts": 10630.0,
+        "ffs": 27276.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:uint8": {
+        "luts": 4072.0,
+        "ffs": 8462.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "streamvbyte:uint16": {
+        "luts": 2551.0,
+        "ffs": 1992.0,
+        "bram_tiles": 4.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "streamvbyte:uint32": {
+        "luts": 2984.0,
+        "ffs": 1989.0,
+        "bram_tiles": 4.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "sz3:ieee_binary32": {
+        "luts": 76283.0,
+        "ffs": 84019.0,
+        "bram_tiles": 74.5,
+        "dsps": 3.0,
+        "uram": 19.0
+      },
+      "sz3:sint32": {
+        "luts": 69231.0,
+        "ffs": 79602.0,
+        "bram_tiles": 74.5,
+        "dsps": 7.0,
+        "uram": 19.0
+      },
+      "szp:ieee_binary32": {
+        "luts": 25420.0,
+        "ffs": 34269.0,
+        "bram_tiles": 0.0,
+        "dsps": 8.0,
+        "uram": 0.0
+      },
+      "szx:ieee_binary32": {
+        "luts": 21325.0,
+        "ffs": 23052.0,
+        "bram_tiles": 5.0,
+        "dsps": 0.0,
+        "uram": 2.0
+      },
+      "zfp:sint32": {
+        "luts": 7073.0,
+        "ffs": 4005.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "zxi1:uint16": {
+        "luts": 10360.0,
+        "ffs": 22856.0,
+        "bram_tiles": 0.0,
+        "dsps": 24.0,
+        "uram": 0.0
+      },
+      "zxi1:uint32": {
+        "luts": 19962.0,
+        "ffs": 41600.0,
+        "bram_tiles": 0.0,
+        "dsps": 32.0,
+        "uram": 0.0
+      },
+      "zxi1:uint8": {
+        "luts": 7984.0,
+        "ffs": 13432.0,
+        "bram_tiles": 0.0,
+        "dsps": 24.0,
+        "uram": 0.0
+      }
+    },
+    "zcu104": {
+      "alp:ieee_binary32": {
+        "luts": 18368.0,
+        "ffs": 11697.0,
+        "bram_tiles": 5.0,
+        "dsps": 0.0,
+        "uram": 1.0
+      },
+      "bdp:sint16": {
+        "luts": 8381.0,
+        "ffs": 17939.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:sint32": {
+        "luts": 15118.0,
+        "ffs": 33536.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:sint8": {
+        "luts": 4937.0,
+        "ffs": 10119.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:uint16": {
+        "luts": 7989.0,
+        "ffs": 17934.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:uint32": {
+        "luts": 14237.0,
+        "ffs": 33524.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "bdp:uint8": {
+        "luts": 4812.0,
+        "ffs": 10117.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "boh:sint16": {
+        "luts": 59198.0,
+        "ffs": 91797.0,
+        "bram_tiles": 9.5,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
+      "boh:sint32": {
+        "luts": 26238.0,
+        "ffs": 47497.0,
+        "bram_tiles": 18.0,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
+      "boh:sint8": {
+        "luts": 47316.0,
+        "ffs": 73850.0,
+        "bram_tiles": 5.5,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
+      "boh:uint32": {
+        "luts": 26240.0,
+        "ffs": 47497.0,
+        "bram_tiles": 18.0,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
+      "boh:uint8": {
+        "luts": 47316.0,
+        "ffs": 73850.0,
+        "bram_tiles": 5.5,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
+      "bol1:ieee_binary32": {
+        "luts": 16116.0,
+        "ffs": 12796.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "ccsds121:uint16": {
+        "luts": 2302.0,
+        "ffs": 2308.0,
+        "bram_tiles": 0.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "ccsds121:uint32": {
+        "luts": 3291.0,
+        "ffs": 3071.0,
+        "bram_tiles": 0.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "ccsds121:uint8": {
+        "luts": 1775.0,
+        "ffs": 1787.0,
+        "bram_tiles": 0.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "hpez:ieee_binary32": {
+        "luts": 89556.0,
+        "ffs": 80504.0,
+        "bram_tiles": 75.5,
+        "dsps": 34.0,
+        "uram": 13.0
+      },
+      "lz4:bfloat16": {
+        "luts": 4113.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:ieee_binary16": {
+        "luts": 4113.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:ieee_binary32": {
+        "luts": 4119.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:opaque_byte8": {
+        "luts": 4135.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:sint16": {
+        "luts": 4113.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:sint32": {
+        "luts": 4119.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:sint8": {
+        "luts": 4127.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:uint16": {
+        "luts": 4113.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:uint32": {
+        "luts": 4119.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:uint8": {
+        "luts": 4127.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "mgard:ieee_binary32": {
+        "luts": 124310.0,
+        "ffs": 102361.0,
+        "bram_tiles": 61.5,
+        "dsps": 8.0,
+        "uram": 13.0
+      },
+      "peh:sint16": {
+        "luts": 20756.0,
+        "ffs": 21278.0,
+        "bram_tiles": 20.0,
+        "dsps": 5.0,
+        "uram": 0.0
+      },
+      "peh:sint32": {
+        "luts": 21053.0,
+        "ffs": 21752.0,
+        "bram_tiles": 30.0,
+        "dsps": 6.0,
+        "uram": 0.0
+      },
+      "peh:sint8": {
+        "luts": 20558.0,
+        "ffs": 21147.0,
+        "bram_tiles": 15.0,
+        "dsps": 4.0,
+        "uram": 0.0
+      },
+      "peh:uint16": {
+        "luts": 20813.0,
+        "ffs": 21273.0,
+        "bram_tiles": 20.0,
+        "dsps": 5.0,
+        "uram": 0.0
+      },
+      "peh:uint32": {
+        "luts": 21106.0,
+        "ffs": 21752.0,
+        "bram_tiles": 30.0,
+        "dsps": 6.0,
+        "uram": 0.0
+      },
+      "peh:uint8": {
+        "luts": 20403.0,
+        "ffs": 21123.0,
+        "bram_tiles": 15.0,
+        "dsps": 4.0,
+        "uram": 0.0
+      },
+      "qsm:uint16": {
+        "luts": 16952.0,
+        "ffs": 47815.0,
+        "bram_tiles": 0.0,
+        "dsps": 18.0,
+        "uram": 0.0
+      },
+      "qsm:uint32": {
+        "luts": 30186.0,
+        "ffs": 91493.0,
+        "bram_tiles": 0.0,
+        "dsps": 18.0,
+        "uram": 0.0
+      },
+      "qsm:uint8": {
+        "luts": 10106.0,
+        "ffs": 25892.0,
+        "bram_tiles": 0.0,
+        "dsps": 16.0,
+        "uram": 0.0
+      },
+      "snappy:bfloat16": {
+        "luts": 4608.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:ieee_binary16": {
+        "luts": 4608.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:ieee_binary32": {
+        "luts": 4608.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:opaque_byte8": {
+        "luts": 4543.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:sint16": {
+        "luts": 4608.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:sint32": {
+        "luts": 4608.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:sint8": {
+        "luts": 4608.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:uint16": {
+        "luts": 4608.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:uint32": {
+        "luts": 4608.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:uint8": {
+        "luts": 4608.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "sperr:ieee_binary32": {
+        "luts": 83271.0,
+        "ffs": 54120.0,
+        "bram_tiles": 12.5,
+        "dsps": 120.0,
+        "uram": 0.0
+      },
+      "spm:sint16": {
+        "luts": 5016.0,
+        "ffs": 14403.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:sint32": {
+        "luts": 8483.0,
+        "ffs": 26803.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:sint8": {
+        "luts": 3198.0,
+        "ffs": 8217.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:uint16": {
+        "luts": 5016.0,
+        "ffs": 14403.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:uint32": {
+        "luts": 8483.0,
+        "ffs": 26803.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "spm:uint8": {
+        "luts": 3198.0,
+        "ffs": 8217.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "streamvbyte:uint16": {
+        "luts": 1905.0,
+        "ffs": 1828.0,
+        "bram_tiles": 4.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "streamvbyte:uint32": {
+        "luts": 2542.0,
+        "ffs": 1828.0,
+        "bram_tiles": 4.5,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "sz3:ieee_binary32": {
+        "luts": 74693.0,
+        "ffs": 83124.0,
+        "bram_tiles": 118.0,
+        "dsps": 4.0,
+        "uram": 13.0
+      },
+      "sz3:sint32": {
+        "luts": 67530.0,
+        "ffs": 78448.0,
+        "bram_tiles": 118.0,
+        "dsps": 8.0,
+        "uram": 13.0
+      },
+      "szp:ieee_binary32": {
+        "luts": 24581.0,
+        "ffs": 32427.0,
+        "bram_tiles": 0.0,
+        "dsps": 11.0,
+        "uram": 0.0
+      },
+      "szx:ieee_binary32": {
+        "luts": 18429.0,
+        "ffs": 22068.0,
+        "bram_tiles": 2.5,
+        "dsps": 0.0,
+        "uram": 2.0
+      },
+      "zfp:sint32": {
+        "luts": 6182.0,
+        "ffs": 3813.0,
+        "bram_tiles": 0.0,
+        "dsps": 0.0,
+        "uram": 0.0
+      },
+      "zxi1:uint16": {
+        "luts": 8590.0,
+        "ffs": 22254.0,
+        "bram_tiles": 0.0,
+        "dsps": 32.0,
+        "uram": 0.0
+      },
+      "zxi1:uint32": {
+        "luts": 15562.0,
+        "ffs": 40537.0,
+        "bram_tiles": 0.0,
+        "dsps": 32.0,
+        "uram": 0.0
+      },
+      "zxi1:uint8": {
+        "luts": 6635.0,
+        "ffs": 13086.0,
+        "bram_tiles": 0.0,
+        "dsps": 32.0,
+        "uram": 0.0
+      }
+    }
+  },
+  "modules": {
+    "alp": {
+      "compress": [
+        "Binary32AddSubRneIterative",
+        "Binary32MulRneIterative",
+        "BoundedStoredWordCutSplitter",
+        "LsbBitReservoirWriter",
+        "SmallDictionaryEncoder"
+      ],
+      "decompress": [
+        "Binary32MulRneIterative",
+        "BoundedStoredWordCutJoiner",
+        "LsbBitReservoirReader",
+        "SmallDictionaryDecoder"
+      ]
+    },
+    "bdp": {
+      "compress": [
+        "BlockCollector",
+        "BlockDeltaZigZagEncoder",
+        "BlockScheduler",
+        "BytePacker"
+      ],
+      "decompress": [
+        "BlockDeltaZigZagDecoder",
+        "BlockExpander",
+        "ByteUnpacker",
+        "ElasticBuffer",
+        "SerialFixedWidthBlockUnpacker"
+      ]
+    },
+    "boh": {
+      "compress": [
+        "BitWidthDetector",
+        "BlockCollector",
+        "BlockOffsetEncoder",
+        "BlockScheduler",
+        "BoundedSparseHistogramRecordValidator",
+        "BoundedSparseHuffmanBuildArtifactBuilderIterativeValidated",
+        "BoundedSparseHuffmanTreeBuilderIterative",
+        "BytePacker",
+        "ElasticBuffer",
+        "HuffmanPrefixEncoder",
+        "HuffmanTreeToCodebookParentTable",
+        "MsbEntropyBitToByte",
+        "ScalarSampleLittleEndianSerializer",
+        "SequentialBlockMinMax",
+        "SparseHuffmanEntropyBitCount",
+        "SynchronousScalarFifo"
+      ],
+      "decompress": [
+        "BlockExpander",
+        "BlockOffsetDecoder",
+        "ByteUnpacker",
+        "ElasticBuffer",
+        "HuffmanTreeMsbByteDecoder",
+        "ScalarSampleLittleEndianParser",
+        "SynchronousScalarFifo"
+      ]
+    },
+    "bol1": {
+      "compress": [
+        "Binary32ExactAbsoluteErrorChecker",
+        "Binary32OddLatticeRadiusDeriver",
+        "IterativeCheckedOddLatticeQuantizer",
+        "IterativeUnsignedDivider",
+        "LsbBitReservoirWriter",
+        "RawBlockArtifactStoreAddressed"
+      ],
+      "decompress": [
+        "Binary32OddLatticeRadiusDeriver",
+        "EarlyTerminatingCheckedUnsignedProductToSigned64",
+        "LsbBitReservoirReader",
+        "PositionFlagBitmapParser"
+      ]
+    },
+    "ccsds121": {
+      "compress": [
+        "CcsdsPredictionErrorMapper",
+        "FramedMsbEntropyBitToByte",
+        "MappedBlockArtifactStoreAddressed",
+        "RiceFixedRemainderEncoder",
+        "RiceMappedValueSplitter",
+        "RiceUnaryQuotientEncoder",
+        "UnitDelayPredictionErrorEncoder"
+      ],
+      "decompress": [
+        "CcsdsPredictionErrorUnmapper",
+        "RiceFixedRemainderDecoder",
+        "RiceMappedValueJoiner",
+        "RiceUnaryQuotientDecoder",
+        "SynchronousScalarFifo",
+        "UnitDelayPredictionErrorDecoder"
+      ]
+    },
+    "hpez": {
+      "compress": [
+        "AddressedStencilContextGatherer",
+        "Binary32AddSubRneIterative",
+        "Binary32Binary64AbsoluteErrorChecker",
+        "Binary32DivRne",
+        "Binary32LinearCombinationRne",
+        "Binary32MulRneIterative",
+        "Binary32RationalLinearCombinationRne",
+        "Binary32SignedCoefficientScaleAddRne",
+        "Binary64AddSubRneIterative",
+        "Binary64DivRne",
+        "Binary64FiniteToBinary32Rne",
+        "Binary64MulRne",
+        "BoundedSparseSymbolHistogramStreamedBlockRam",
+        "CountedByteSectionConcatenator",
+        "DenseSideAddressedSymbolReplay",
+        "DenseSideFrameStoreAddressed",
+        "DenseSideSplitter",
+        "ElasticBuffer",
+        "FixedInt32LittleEndianSerializer",
+        "FramedAddressedScratchpad",
+        "HuffmanPrefixEncoderSparseLookup",
+        "MsbEntropyBitToByte",
+        "SparseHuffmanArtifactProducedStore",
+        "SparseHuffmanArtifactProducerStreamed",
+        "SparseHuffmanArtifactStoreAddressed",
+        "SparseHuffmanEntropyBitCountAddressed",
+        "SparseHuffmanPrefixEncoderSparseLookupReadClient",
+        "SparseHuffmanSymbolStreamArtifactStoreBlockRamHistogram",
+        "SparseHuffmanTreePreorderAddressed",
+        "SparseWideHuffmanArtifactPhaseScheduler",
+        "StaticStencilScheduler",
+        "UnsignedInt64ToBinary64Rne"
+      ],
+      "decompress": [
+        "AddressedStencilContextGatherer",
+        "Binary32AddSubRneIterative",
+        "Binary32DivRne",
+        "Binary32LinearCombinationRne",
+        "Binary32MulRneIterative",
+        "Binary32RationalLinearCombinationRne",
+        "Binary32SignedCoefficientScaleAddRne",
+        "Binary64AddSubRneIterative",
+        "Binary64FiniteToBinary32Rne",
+        "Binary64MulRne",
+        "CountedByteSectionSplitter",
+        "DenseSideAddressedSymbolReplay",
+        "DenseSideFrameStoreAddressed",
+        "DenseSideJoiner",
+        "ElasticBuffer",
+        "FixedInt32LittleEndianParser",
+        "FramedAddressedScratchpad",
+        "HuffmanTreeMsbByteDecoder",
+        "SentinelEntropySymbolToDenseSideBeat",
+        "StaticStencilScheduler",
+        "UnsignedInt64ToBinary64Rne"
+      ]
+    },
+    "lz4": {
+      "compress": [
+        "AddressedByteStore",
+        "BytePacker",
+        "ElasticBuffer"
+      ],
+      "decompress": [
+        "AddressedByteStore",
+        "ByteUnpacker",
+        "ElasticBuffer"
+      ]
+    },
+    "mgard": {
+      "compress": [
+        "Binary32AddSubRneIterative",
+        "Binary32DivRne",
+        "Binary32LinearQuantizerRna",
+        "Binary32MulRne",
+        "Binary32MulRneIterative",
+        "Binary32RestrictionPairAddRne",
+        "Binary32ToSignedInt64Rna",
+        "Binary32TridiagonalRowApplyRne",
+        "Binary32TridiagonalSolveRne",
+        "Binary32WeightedInterpolationAddRne",
+        "ElasticBuffer",
+        "FramedBinary32LinearQuantizerRna",
+        "FramedCodeToSampleAdapter",
+        "ScalarFormatLittleEndianSerializer",
+        "ScalarSampleLittleEndianSerializer"
+      ],
+      "decompress": [
+        "Binary32AddSubRneIterative",
+        "Binary32DivRne",
+        "Binary32LinearDequantizerRne",
+        "Binary32MulRne",
+        "Binary32MulRneIterative",
+        "Binary32RestrictionPairAddRne",
+        "Binary32TridiagonalRowApplyRne",
+        "Binary32TridiagonalSolveRne",
+        "Binary32WeightedInterpolationAddRne",
+        "ElasticBuffer",
+        "FramedBinary32LinearDequantizerRne",
+        "FramedSampleToCodeAdapter",
+        "ScalarFormatLittleEndianParser",
+        "ScalarSampleLittleEndianParser",
+        "SignedInt64ToBinary32Rne"
+      ]
+    },
+    "peh": {
+      "compress": [
+        "BoundedSparseSymbolHistogramStreamedBlockRam",
+        "BytePacker",
+        "DecoupledFork2",
+        "DenseSideFrameStoreAddressed",
+        "DenseSideSplitter",
+        "HuffmanPrefixEncoderAddressed",
+        "IterativeAsymmetricUnsignedDivider",
+        "LsbBitReservoirWriter",
+        "MsbEntropyBitToByte",
+        "ScalarSampleLittleEndianSerializer",
+        "SparseHuffmanArtifactPhaseScheduler",
+        "SparseHuffmanArtifactProducedStore",
+        "SparseHuffmanArtifactProducerStreamed",
+        "SparseHuffmanArtifactStoreAddressed",
+        "SparseHuffmanEntropyBitCountAddressed",
+        "SparseHuffmanPrefixEncoderReadClient",
+        "SparseHuffmanSymbolStreamArtifactStoreBlockRamHistogram",
+        "SparseHuffmanTreePreorderAddressed"
+      ],
+      "decompress": [
+        "ByteUnpacker",
+        "DenseSideFrameStoreAddressed",
+        "ElasticBuffer",
+        "HuffmanTreeMsbByteDecoder",
+        "LsbBitReservoirReader",
+        "ScalarSampleLittleEndianParser"
+      ]
+    },
+    "qsm": {
+      "compress": [
+        "BlockCollector",
+        "BlockScheduler",
+        "BytePacker",
+        "IterativeAsymmetricUnsignedDivider",
+        "ParallelIterativeBlockStepQuantizer",
+        "SerialFixedWidthBlockPacker",
+        "ZeroAnchorBlockQuantizer",
+        "ZeroBitmapCompactor"
+      ],
+      "decompress": [
+        "BankedBlockStepDequantizer",
+        "BlockExpander",
+        "ByteUnpacker",
+        "ElasticBuffer",
+        "PipelinedUnsignedMultiplier32",
+        "SerialFixedWidthBlockUnpacker",
+        "ZeroBitmapJoiner"
+      ]
+    },
+    "snappy": {
+      "compress": [
+        "AddressedByteStore",
+        "BytePacker",
+        "ElasticBuffer"
+      ],
+      "decompress": [
+        "AddressedByteStore",
+        "ByteUnpacker",
+        "ElasticBuffer"
+      ]
+    },
+    "sperr": {
+      "compress": [
+        "Binary64AddSubRneIterative",
+        "Binary64DivRne",
+        "Binary64MulRne",
+        "Binary64SymmetricLiftingUpdate",
+        "UnsignedInt64ToBinary64Rne"
+      ],
+      "decompress": [
+        "Binary64AddSubRneIterative",
+        "Binary64DivRne",
+        "Binary64FiniteToBinary32Rne",
+        "Binary64MulRne",
+        "Binary64SymmetricLiftingUpdate",
+        "UnsignedInt64ToBinary64Rne"
+      ]
+    },
+    "spm": {
+      "compress": [
+        "BlockCollector",
+        "BlockScheduler",
+        "BytePacker",
+        "ZeroBitmapSplitter"
+      ],
+      "decompress": [
+        "BlockExpander",
+        "ByteUnpacker",
+        "ElasticBuffer",
+        "ZeroBitmapJoiner"
+      ]
+    },
+    "streamvbyte": {
+      "compress": [
+        "BytePacker"
+      ],
+      "decompress": [
+        "ByteUnpacker"
+      ]
+    },
+    "sz3": {
+      "compress": [
+        "BoundedSparseHistogramRecordValidator",
+        "BoundedSparseHuffmanBuildArtifactBuilderIterativeValidated",
+        "BoundedSparseHuffmanTreeBuilderIterative",
+        "BoundedSparseSymbolHistogramPipelined",
+        "ElasticBuffer",
+        "FixedInt32LittleEndianSerializer",
+        "FramedMsbEntropyBitToByte",
+        "HuffmanPrefixEncoder",
+        "HuffmanTreeToCodebookParentTable",
+        "IterativeUnsignedDivider",
+        "PositiveUInt32ToBinary64",
+        "SynchronousByteStore",
+        "SynchronousScalarFifo"
+      ],
+      "decompress": [
+        "ElasticBuffer",
+        "FixedInt32LittleEndianParser",
+        "HuffmanTreeMsbByteDecoder",
+        "PositiveBinary64ToUInt32",
+        "PositiveUInt32ToBinary64",
+        "SynchronousByteStore",
+        "SynchronousScalarFifo"
+      ]
+    },
+    "szp": {
+      "compress": [
+        "Binary64DivRne",
+        "Binary64MulRne",
+        "BytePacker"
+      ],
+      "decompress": [
+        "Binary32MulRneIterative",
+        "ByteUnpacker"
+      ]
+    },
+    "szx": {
+      "compress": [
+        "Binary32AddSubRneIterative",
+        "Binary32MulRneIterative",
+        "BlockCollector",
+        "BlockScheduler",
+        "FloatingSequentialBlockMinMax",
+        "RawBlockArtifactStoreAddressed"
+      ],
+      "decompress": [
+        "Binary32AddSubRneIterative"
+      ]
+    },
+    "zfp": {
+      "compress": [
+        "BlockScheduler",
+        "BytePacker",
+        "LsbBitReservoirWriter",
+        "LsbWordToByteStream"
+      ],
+      "decompress": [
+        "ByteStreamToLsbWord",
+        "ByteUnpacker",
+        "LsbBitReservoirReader"
+      ]
+    },
+    "zxi1": {
+      "compress": [
+        "BlockCollector",
+        "BlockScheduler",
+        "BytePacker",
+        "IterativeAsymmetricUnsignedDivider",
+        "ParallelIterativeBlockStepQuantizer",
+        "SequentialBlockMinMax"
+      ],
+      "decompress": [
+        "BankedBlockStepDequantizer",
+        "BlockExpander",
+        "ByteUnpacker",
+        "ElasticBuffer",
+        "PipelinedUnsignedMultiplier32",
+        "SerialFixedWidthBlockUnpacker"
+      ]
+    }
+  }
+}

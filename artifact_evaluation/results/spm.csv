@@ -1,0 +1,3 @@
+mode,standard_host_GBps,fused_host_GBps,standard_luts,fused_luts,standard_ffs,fused_ffs
+resident,0.189551,0.194828,2684,3079,7073,4964
+pcie_inclusive,0.120459,0.122398,2684,3079,7073,4964

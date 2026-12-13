@@ -1,0 +1,3 @@
+physical_case,continuous_finite_batch_cycles,single_first_output_latency_cycles,u280_luts,u280_ffs,u280_dsps
+binary32_mul_rne,260,4,511,174,2
+binary32_mul_rne_iterative,7936,30,482,368,0

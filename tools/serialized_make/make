@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+#
+# chiseltest 0.5.6 calls GNU Make with a bare "-j".  Replace only that
+# unbounded option with "-j1" so Verilator's generated PCH aliases cannot
+# race their consumers.  Verilator 5.006 on this host may also omit the
+# suffix aliases expected by GCC; recreate those aliases from the generated
+# makefile prefix before compilation.  Preserve every make option otherwise.
+set -euo pipefail
+
+args=()
+make_dir="."
+makefile=""
+expect_dir=false
+expect_makefile=false
+for arg in "$@"; do
+  if [[ "$expect_dir" == true ]]; then
+    make_dir="$arg"
+    expect_dir=false
+  elif [[ "$expect_makefile" == true ]]; then
+    makefile="$arg"
+    expect_makefile=false
+  fi
+
+  if [[ "$arg" == "-C" ]]; then
+    expect_dir=true
+    args+=("$arg")
+  elif [[ "$arg" == "-f" ]]; then
+    expect_makefile=true
+    args+=("$arg")
+  elif [[ "$arg" == "-j" ]]; then
+    args+=("-j1")
+  else
+    args+=("$arg")
+  fi
+done
+
+if [[ -n "$makefile" ]]; then
+  prefix="${makefile%.mk}"
+  header="${prefix}__pch.h"
+  if [[ -f "${make_dir}/${header}" ]]; then
+    ln -sf "$header" "${make_dir}/${header}.fast"
+    ln -sf "$header" "${make_dir}/${header}.slow"
+  fi
+fi
+
+exec /usr/bin/make "${args[@]}"

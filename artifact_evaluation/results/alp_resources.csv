@@ -1,0 +1,7 @@
+direction,variant,core_luts,core_ffs,kernel_luts,kernel_ffs
+compress,modular,11357,6931,15958.0,13201.0
+decompress,modular,7236,3986,11093.0,10124.0
+compress,fused,11438,6859,15668.0,13121.0
+decompress,fused,7101,3882,10860.0,10022.0
+compress,streamed,11556,7003,16015.0,13271.0
+decompress,streamed,7180,4020,11151.0,10166.0

@@ -1,0 +1,5 @@
+codec,stalls,frames,baseline_cycles,prefetch_cycles
+lz4,false,24,200726,184110
+lz4,true,24,230907,219193
+snappy,false,24,183171,174807
+snappy,true,24,215346,210194

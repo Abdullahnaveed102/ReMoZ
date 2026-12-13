@@ -1,0 +1,2 @@
+axis,baseline,candidate,scenario,useful_unit,useful_count,baseline_batch_cycles,candidate_batch_cycles,finite_batch_cycle_speedup,qualification,device,baseline_luts,candidate_luts,baseline_ffs,candidate_ffs,baseline_bram_tiles,candidate_bram_tiles
+FIFO response credits,fifo_64x32_response2,fifo_64x32_response3,continuous256,word,256,386,259,1.490347490,same depth32-bit data and explicit RAM; only response-credit capacity differs,u280,52,58,30,32,0.5,0.5
