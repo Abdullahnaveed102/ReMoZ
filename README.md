@@ -42,3 +42,14 @@ Restored: 0, 7, 0, 0, 12, 0, 0, 0
 Next, [change the samples or block size](examples/README.md#sparse-map-round-trip).
 Keep `REMOZ_WORK` set for later commands. Without it the tools use
 `.work/` in the checkout. See [offline builds and outputs](tools/README.md#build-and-output-directories).
+
+## License and acknowledgment
+
+ReMoZ is part of the [SZ compression framework](https://github.com/szcompressor).
+The [BSD 3-Clause License](LICENSE) covers ReMoZ's original software and
+FPGA design sources.
+[HardFloat](library/common/hardfloat/) is distributed under its
+[own license](library/common/hardfloat/LICENSE).
+
+This product includes software produced by UChicago Argonne, LLC under
+Contract No. DE-AC02-06CH11357 with the Department of Energy.
