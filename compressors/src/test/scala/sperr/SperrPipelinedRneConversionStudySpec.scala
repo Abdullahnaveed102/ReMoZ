@@ -32,7 +32,7 @@ class SperrPipelinedRneConversionStudySpec extends AnyFlatSpec
   private val oraclePath = root.resolve(
     "evaluation/results/sperr_fp32_2d_reference_20260906/official_16x16_pwe_0p01.sperr")
   private val outputPath = root.resolve(
-    "evaluation/results/step2_binary64_rne_converter_architecture_study_20260929/complete_cycle_results.csv")
+    "evaluation/results/step2_binary64_rne_converter_architecture_study/complete_cycle_results.csv")
   private val pweBits = BigInt(java.lang.Double.doubleToRawLongBits(0.01)) &
     ((BigInt(1) << 64) - 1)
 

@@ -2,9 +2,9 @@
  * ReMoZ | coding | SparseHuffmanPrefixEncoderReadClient,
  *   SparseHuffmanTreePreorderAddressed
  *
- * Root-left-right traversal client for a retained creation-order Huffman tree.
- * - Definitions: SparseHuffmanTreePreorderAddressed,
- *   SparseHuffmanPrefixEncoderReadClient, EmitSparseHuffmanTreePreorderAddressed4096x128.
+ * Read a retained Huffman tree or codebook by address.
+ * - Traverse the tree in preorder, saving pending right children on a stack.
+ * - Load codebook entries in order before encoding the symbol stream.
  */
 
 package modularhwcomp.coding

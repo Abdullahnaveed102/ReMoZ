@@ -1,9 +1,9 @@
 /*
  * ReMoZ | coding | PositionFlagBitmapPacker, PositionFlagBitmapParser
  *
- * Packs an ordered Boolean stream into canonical LSB-position bitmap bytes.
- * - Definitions: PositionFlagBitmapPacker, PositionFlagBitmapParser,
- *   EmitPositionFlagBitmapPacker64.
+ * Pack one flag per position and recover the flags in order.
+ * - Position p occupies bit p % 8 of byte p / 8.
+ * - The count distinguishes valid flags from zero padding in the last byte.
  */
 
 package modularhwcomp.coding

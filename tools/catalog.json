@@ -57,6 +57,13 @@
         "dsps": 2.0,
         "uram": 0.0
       },
+      "boh:sint32": {
+        "luts": 26218.0,
+        "ffs": 47496.0,
+        "bram_tiles": 18.0,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
       "boh:sint8": {
         "luts": 47344.0,
         "ffs": 73838.0,
@@ -114,85 +121,85 @@
         "uram": 0.0
       },
       "hpez:ieee_binary32": {
-        "luts": 89155.0,
-        "ffs": 80333.0,
+        "luts": 89415.0,
+        "ffs": 80449.0,
         "bram_tiles": 75.5,
         "dsps": 34.0,
         "uram": 13.0
       },
       "lz4:bfloat16": {
-        "luts": 4117.0,
+        "luts": 4121.0,
         "ffs": 3748.0,
         "bram_tiles": 25.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:ieee_binary16": {
-        "luts": 4117.0,
+        "luts": 4121.0,
         "ffs": 3748.0,
         "bram_tiles": 25.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:ieee_binary32": {
-        "luts": 4119.0,
+        "luts": 4123.0,
         "ffs": 3748.0,
         "bram_tiles": 25.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:opaque_byte8": {
-        "luts": 4135.0,
+        "luts": 4146.0,
         "ffs": 3748.0,
         "bram_tiles": 25.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:sint16": {
-        "luts": 4117.0,
+        "luts": 4121.0,
         "ffs": 3748.0,
         "bram_tiles": 25.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:sint32": {
-        "luts": 4119.0,
+        "luts": 4123.0,
         "ffs": 3748.0,
         "bram_tiles": 25.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:sint8": {
-        "luts": 4121.0,
+        "luts": 4125.0,
         "ffs": 3748.0,
         "bram_tiles": 25.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:uint16": {
-        "luts": 4117.0,
-        "ffs": 3748.0,
-        "bram_tiles": 25.5,
-        "dsps": 3.0,
-        "uram": 0.0
-      },
-      "lz4:uint32": {
-        "luts": 4119.0,
-        "ffs": 3748.0,
-        "bram_tiles": 25.5,
-        "dsps": 3.0,
-        "uram": 0.0
-      },
-      "lz4:uint8": {
         "luts": 4121.0,
         "ffs": 3748.0,
         "bram_tiles": 25.5,
         "dsps": 3.0,
         "uram": 0.0
       },
+      "lz4:uint32": {
+        "luts": 4123.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "lz4:uint8": {
+        "luts": 4125.0,
+        "ffs": 3748.0,
+        "bram_tiles": 25.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
       "mgard:ieee_binary32": {
-        "luts": 124092.0,
-        "ffs": 102362.0,
+        "luts": 123917.0,
+        "ffs": 102528.0,
         "bram_tiles": 61.5,
         "dsps": 8.0,
         "uram": 13.0
@@ -240,91 +247,91 @@
         "uram": 0.0
       },
       "qsm:uint16": {
-        "luts": 16913.0,
-        "ffs": 47793.0,
+        "luts": 17018.0,
+        "ffs": 47787.0,
         "bram_tiles": 0.0,
         "dsps": 18.0,
         "uram": 0.0
       },
       "qsm:uint32": {
-        "luts": 30204.0,
-        "ffs": 91492.0,
+        "luts": 30303.0,
+        "ffs": 91506.0,
         "bram_tiles": 0.0,
         "dsps": 18.0,
         "uram": 0.0
       },
       "qsm:uint8": {
-        "luts": 10098.0,
+        "luts": 10261.0,
         "ffs": 25892.0,
         "bram_tiles": 0.0,
         "dsps": 16.0,
         "uram": 0.0
       },
       "snappy:bfloat16": {
-        "luts": 4606.0,
+        "luts": 4607.0,
         "ffs": 4231.0,
         "bram_tiles": 24.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:ieee_binary16": {
-        "luts": 4606.0,
+        "luts": 4607.0,
         "ffs": 4231.0,
         "bram_tiles": 24.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:ieee_binary32": {
-        "luts": 4604.0,
+        "luts": 4605.0,
         "ffs": 4231.0,
         "bram_tiles": 24.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:opaque_byte8": {
-        "luts": 4532.0,
+        "luts": 4534.0,
         "ffs": 4231.0,
         "bram_tiles": 24.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:sint16": {
-        "luts": 4606.0,
+        "luts": 4607.0,
         "ffs": 4231.0,
         "bram_tiles": 24.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:sint32": {
-        "luts": 4604.0,
+        "luts": 4605.0,
         "ffs": 4231.0,
         "bram_tiles": 24.5,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:sint8": {
-        "luts": 4603.0,
-        "ffs": 4231.0,
-        "bram_tiles": 24.5,
-        "dsps": 3.0,
-        "uram": 0.0
-      },
-      "snappy:uint16": {
-        "luts": 4606.0,
-        "ffs": 4231.0,
-        "bram_tiles": 24.5,
-        "dsps": 3.0,
-        "uram": 0.0
-      },
-      "snappy:uint32": {
         "luts": 4604.0,
         "ffs": 4231.0,
         "bram_tiles": 24.5,
         "dsps": 3.0,
         "uram": 0.0
       },
+      "snappy:uint16": {
+        "luts": 4607.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
+      "snappy:uint32": {
+        "luts": 4605.0,
+        "ffs": 4231.0,
+        "bram_tiles": 24.5,
+        "dsps": 3.0,
+        "uram": 0.0
+      },
       "snappy:uint8": {
-        "luts": 4603.0,
+        "luts": 4604.0,
         "ffs": 4231.0,
         "bram_tiles": 24.5,
         "dsps": 3.0,
@@ -401,15 +408,15 @@
         "uram": 13.0
       },
       "sz3:sint32": {
-        "luts": 67506.0,
-        "ffs": 78449.0,
+        "luts": 67766.0,
+        "ffs": 78590.0,
         "bram_tiles": 118.0,
         "dsps": 8.0,
         "uram": 13.0
       },
       "szp:ieee_binary32": {
-        "luts": 24536.0,
-        "ffs": 32374.0,
+        "luts": 24626.0,
+        "ffs": 32458.0,
         "bram_tiles": 0.0,
         "dsps": 11.0,
         "uram": 0.0
@@ -429,21 +436,21 @@
         "uram": 0.0
       },
       "zxi1:uint16": {
-        "luts": 8585.0,
+        "luts": 8689.0,
         "ffs": 22256.0,
         "bram_tiles": 0.0,
         "dsps": 32.0,
         "uram": 0.0
       },
       "zxi1:uint32": {
-        "luts": 15574.0,
+        "luts": 15671.0,
         "ffs": 40550.0,
         "bram_tiles": 0.0,
         "dsps": 32.0,
         "uram": 0.0
       },
       "zxi1:uint8": {
-        "luts": 6631.0,
+        "luts": 6738.0,
         "ffs": 13086.0,
         "bram_tiles": 0.0,
         "dsps": 32.0,
@@ -571,85 +578,85 @@
         "uram": 0.0
       },
       "hpez:ieee_binary32": {
-        "luts": 92233.0,
-        "ffs": 82874.0,
+        "luts": 92549.0,
+        "ffs": 83038.0,
         "bram_tiles": 51.5,
         "dsps": 27.0,
         "uram": 15.0
       },
       "lz4:bfloat16": {
-        "luts": 5466.0,
-        "ffs": 3929.0,
+        "luts": 5496.0,
+        "ffs": 3955.0,
         "bram_tiles": 26.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:ieee_binary16": {
-        "luts": 5466.0,
-        "ffs": 3929.0,
+        "luts": 5496.0,
+        "ffs": 3955.0,
         "bram_tiles": 26.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:ieee_binary32": {
-        "luts": 5492.0,
-        "ffs": 3957.0,
+        "luts": 5477.0,
+        "ffs": 3979.0,
         "bram_tiles": 26.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:opaque_byte8": {
-        "luts": 5500.0,
-        "ffs": 3956.0,
+        "luts": 5472.0,
+        "ffs": 3986.0,
         "bram_tiles": 26.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:sint16": {
-        "luts": 5466.0,
-        "ffs": 3929.0,
+        "luts": 5496.0,
+        "ffs": 3955.0,
         "bram_tiles": 26.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:sint32": {
-        "luts": 5492.0,
-        "ffs": 3957.0,
+        "luts": 5477.0,
+        "ffs": 3979.0,
         "bram_tiles": 26.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:sint8": {
-        "luts": 5506.0,
-        "ffs": 3957.0,
+        "luts": 5508.0,
+        "ffs": 3959.0,
         "bram_tiles": 26.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:uint16": {
-        "luts": 5466.0,
-        "ffs": 3929.0,
+        "luts": 5496.0,
+        "ffs": 3955.0,
         "bram_tiles": 26.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:uint32": {
-        "luts": 5492.0,
-        "ffs": 3957.0,
+        "luts": 5477.0,
+        "ffs": 3979.0,
         "bram_tiles": 26.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "lz4:uint8": {
-        "luts": 5506.0,
-        "ffs": 3957.0,
+        "luts": 5508.0,
+        "ffs": 3959.0,
         "bram_tiles": 26.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "mgard:ieee_binary32": {
-        "luts": 130514.0,
-        "ffs": 104181.0,
+        "luts": 126571.0,
+        "ffs": 104427.0,
         "bram_tiles": 43.0,
         "dsps": 5.0,
         "uram": 15.0
@@ -697,92 +704,92 @@
         "uram": 0.0
       },
       "qsm:uint16": {
-        "luts": 19024.0,
-        "ffs": 48478.0,
+        "luts": 18945.0,
+        "ffs": 48419.0,
         "bram_tiles": 0.0,
         "dsps": 14.0,
         "uram": 0.0
       },
       "qsm:uint32": {
-        "luts": 33556.0,
-        "ffs": 93607.0,
+        "luts": 33576.0,
+        "ffs": 93583.0,
         "bram_tiles": 0.0,
         "dsps": 18.0,
         "uram": 0.0
       },
       "qsm:uint8": {
-        "luts": 11804.0,
-        "ffs": 26306.0,
+        "luts": 11985.0,
+        "ffs": 26336.0,
         "bram_tiles": 0.0,
         "dsps": 12.0,
         "uram": 0.0
       },
       "snappy:bfloat16": {
-        "luts": 6181.0,
-        "ffs": 4475.0,
+        "luts": 6177.0,
+        "ffs": 4465.0,
         "bram_tiles": 25.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:ieee_binary16": {
-        "luts": 6181.0,
-        "ffs": 4475.0,
+        "luts": 6177.0,
+        "ffs": 4465.0,
         "bram_tiles": 25.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:ieee_binary32": {
-        "luts": 6187.0,
-        "ffs": 4474.0,
+        "luts": 6183.0,
+        "ffs": 4464.0,
         "bram_tiles": 25.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:opaque_byte8": {
-        "luts": 6190.0,
-        "ffs": 4467.0,
+        "luts": 6196.0,
+        "ffs": 4485.0,
         "bram_tiles": 25.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:sint16": {
-        "luts": 6181.0,
-        "ffs": 4475.0,
+        "luts": 6177.0,
+        "ffs": 4465.0,
         "bram_tiles": 25.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:sint32": {
-        "luts": 6187.0,
-        "ffs": 4474.0,
+        "luts": 6183.0,
+        "ffs": 4464.0,
         "bram_tiles": 25.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:sint8": {
-        "luts": 6208.0,
-        "ffs": 4479.0,
+        "luts": 6204.0,
+        "ffs": 4469.0,
         "bram_tiles": 25.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:uint16": {
-        "luts": 6181.0,
-        "ffs": 4475.0,
+        "luts": 6177.0,
+        "ffs": 4465.0,
         "bram_tiles": 25.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:uint32": {
-        "luts": 6187.0,
-        "ffs": 4474.0,
+        "luts": 6183.0,
+        "ffs": 4464.0,
         "bram_tiles": 25.0,
         "dsps": 3.0,
         "uram": 0.0
       },
       "snappy:uint8": {
-        "luts": 6208.0,
-        "ffs": 4479.0,
+        "luts": 6204.0,
+        "ffs": 4469.0,
         "bram_tiles": 25.0,
         "dsps": 3.0,
         "uram": 0.0
@@ -858,15 +865,15 @@
         "uram": 19.0
       },
       "sz3:sint32": {
-        "luts": 69231.0,
-        "ffs": 79602.0,
+        "luts": 69794.0,
+        "ffs": 79735.0,
         "bram_tiles": 74.5,
         "dsps": 7.0,
         "uram": 19.0
       },
       "szp:ieee_binary32": {
-        "luts": 25420.0,
-        "ffs": 34269.0,
+        "luts": 25452.0,
+        "ffs": 34212.0,
         "bram_tiles": 0.0,
         "dsps": 8.0,
         "uram": 0.0
@@ -886,22 +893,22 @@
         "uram": 0.0
       },
       "zxi1:uint16": {
-        "luts": 10360.0,
-        "ffs": 22856.0,
+        "luts": 10575.0,
+        "ffs": 22851.0,
         "bram_tiles": 0.0,
         "dsps": 24.0,
         "uram": 0.0
       },
       "zxi1:uint32": {
-        "luts": 19962.0,
-        "ffs": 41600.0,
+        "luts": 20210.0,
+        "ffs": 41593.0,
         "bram_tiles": 0.0,
         "dsps": 32.0,
         "uram": 0.0
       },
       "zxi1:uint8": {
-        "luts": 7984.0,
-        "ffs": 13432.0,
+        "luts": 8255.0,
+        "ffs": 13437.0,
         "bram_tiles": 0.0,
         "dsps": 24.0,
         "uram": 0.0
@@ -978,6 +985,13 @@
         "dsps": 2.0,
         "uram": 0.0
       },
+      "boh:uint16": {
+        "luts": 63223.0,
+        "ffs": 91847.0,
+        "bram_tiles": 9.5,
+        "dsps": 2.0,
+        "uram": 0.0
+      },
       "boh:uint32": {
         "luts": 26240.0,
         "ffs": 47497.0,
@@ -1021,8 +1035,8 @@
         "uram": 0.0
       },
       "hpez:ieee_binary32": {
-        "luts": 89556.0,
-        "ffs": 80504.0,
+        "luts": 89595.0,
+        "ffs": 80637.0,
         "bram_tiles": 75.5,
         "dsps": 34.0,
         "uram": 13.0
@@ -1049,7 +1063,7 @@
         "uram": 0.0
       },
       "lz4:opaque_byte8": {
-        "luts": 4135.0,
+        "luts": 4137.0,
         "ffs": 3748.0,
         "bram_tiles": 25.5,
         "dsps": 3.0,
@@ -1098,8 +1112,8 @@
         "uram": 0.0
       },
       "mgard:ieee_binary32": {
-        "luts": 124310.0,
-        "ffs": 102361.0,
+        "luts": 124137.0,
+        "ffs": 102526.0,
         "bram_tiles": 61.5,
         "dsps": 8.0,
         "uram": 13.0
@@ -1147,21 +1161,21 @@
         "uram": 0.0
       },
       "qsm:uint16": {
-        "luts": 16952.0,
-        "ffs": 47815.0,
+        "luts": 16992.0,
+        "ffs": 47812.0,
         "bram_tiles": 0.0,
         "dsps": 18.0,
         "uram": 0.0
       },
       "qsm:uint32": {
-        "luts": 30186.0,
-        "ffs": 91493.0,
+        "luts": 30238.0,
+        "ffs": 91511.0,
         "bram_tiles": 0.0,
         "dsps": 18.0,
         "uram": 0.0
       },
       "qsm:uint8": {
-        "luts": 10106.0,
+        "luts": 10265.0,
         "ffs": 25892.0,
         "bram_tiles": 0.0,
         "dsps": 16.0,
@@ -1189,7 +1203,7 @@
         "uram": 0.0
       },
       "snappy:opaque_byte8": {
-        "luts": 4543.0,
+        "luts": 4541.0,
         "ffs": 4231.0,
         "bram_tiles": 24.5,
         "dsps": 3.0,
@@ -1308,15 +1322,15 @@
         "uram": 13.0
       },
       "sz3:sint32": {
-        "luts": 67530.0,
-        "ffs": 78448.0,
+        "luts": 67890.0,
+        "ffs": 78623.0,
         "bram_tiles": 118.0,
         "dsps": 8.0,
         "uram": 13.0
       },
       "szp:ieee_binary32": {
-        "luts": 24581.0,
-        "ffs": 32427.0,
+        "luts": 24597.0,
+        "ffs": 32363.0,
         "bram_tiles": 0.0,
         "dsps": 11.0,
         "uram": 0.0
@@ -1336,21 +1350,21 @@
         "uram": 0.0
       },
       "zxi1:uint16": {
-        "luts": 8590.0,
-        "ffs": 22254.0,
+        "luts": 8688.0,
+        "ffs": 22248.0,
         "bram_tiles": 0.0,
         "dsps": 32.0,
         "uram": 0.0
       },
       "zxi1:uint32": {
-        "luts": 15562.0,
-        "ffs": 40537.0,
+        "luts": 15656.0,
+        "ffs": 40536.0,
         "bram_tiles": 0.0,
         "dsps": 32.0,
         "uram": 0.0
       },
       "zxi1:uint8": {
-        "luts": 6635.0,
+        "luts": 6739.0,
         "ffs": 13086.0,
         "bram_tiles": 0.0,
         "dsps": 32.0,

@@ -1,66 +1,66 @@
 codec,datatype,fidelity,profile,scope
-alp,ieee_binary32,exact,representative,ALP1 project container; decimal/ALP-RD; factor indices0..9
-bdp,sint16,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-bdp,sint32,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-bdp,sint8,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-bdp,uint16,exact,representative,
-bdp,uint32,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-bdp,uint8,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-boh,sint16,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-boh,sint32,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-boh,sint8,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-boh,uint16,exact,representative,
-boh,uint32,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-boh,uint8,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-bol1,ieee_binary32,bounded,representative,
-ccsds121,uint16,exact,representative,block64 RSI1; Basic k0..13/no-compression; no Zero-Block/Second-Extension
-ccsds121,uint32,exact,typed,"{""block_samples"": 64, ""kind"": ""frame_samples"", ""max_blocks"": 64, ""samples"": 4096}"
-ccsds121,uint8,exact,typed,"{""block_samples"": 64, ""kind"": ""frame_samples"", ""max_blocks"": 64, ""samples"": 4096}"
-hpez,ieee_binary32,bounded,representative,FP32 16x16 Q2; software-selected predictor schedule; project container plus AMD Zstd
-lz4,bfloat16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
-lz4,ieee_binary16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
-lz4,ieee_binary32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
-lz4,opaque_byte8,exact,representative,legal raw blocks inside project envelope; token choices may differ
-lz4,sint16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
-lz4,sint32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
-lz4,sint8,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 4096}"
-lz4,uint16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
-lz4,uint32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
-lz4,uint8,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 4096}"
-mgard,ieee_binary32,bounded,representative,FP32 uniform1D64 L-infinity; project container plus AMD Zstd
-peh,sint16,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-peh,sint32,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-peh,sint8,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-peh,uint16,bounded,representative,
-peh,uint32,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-peh,uint8,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-qsm,uint16,bounded,representative,
-qsm,uint32,bounded,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-qsm,uint8,bounded,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-snappy,bfloat16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
-snappy,ieee_binary16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
-snappy,ieee_binary32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
-snappy,opaque_byte8,exact,representative,legal raw tags inside project envelope; token choices may differ
-snappy,sint16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
-snappy,sint32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
-snappy,sint8,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 4096}"
-snappy,uint16,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 2048}"
-snappy,uint32,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 1024}"
-snappy,uint8,exact,typed,"{""bytes"": 4096, ""kind"": ""frame_bytes"", ""samples"": 4096}"
-sperr,ieee_binary32,bounded,representative,FP32 16x16 PWE; official v0.8.5 stream
-spm,sint16,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-spm,sint32,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-spm,sint8,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-spm,uint16,exact,representative,
-spm,uint32,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-spm,uint8,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-streamvbyte,uint16,exact,representative,upstream control/data stream inside project envelope
-streamvbyte,uint32,exact,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-sz3,ieee_binary32,bounded,typed,"{""kind"": ""frame_samples"", ""samples"": 4096}"
-sz3,sint32,bounded,representative,SInt32 interpolation; <=49 symbols; <=32768 staged bytes; AMD RFC8878 Zstd
-szp,ieee_binary32,bounded,representative,current accepted frames preserve selected upstream bytes; exact final-bound rejection
-szx,ieee_binary32,bounded,representative,current accepted frames preserve selected upstream bytes; exact final-bound rejection
-zfp,sint32,exact,representative,
-zxi1,uint16,exact,representative,
-zxi1,uint32,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
-zxi1,uint8,exact,typed,"{""block_samples"": 64, ""frame_samples"": null, ""kind"": ""streamed_blocks""}"
+alp,ieee_binary32,exact,representative,ALP1 container; decimal and ALP-RD modes; factor indices 0-9
+bdp,sint8,exact,typed,Streamed blocks of up to 64 samples
+bdp,sint16,exact,typed,Streamed blocks of up to 64 samples
+bdp,sint32,exact,typed,Streamed blocks of up to 64 samples
+bdp,uint8,exact,typed,Streamed blocks of up to 64 samples
+bdp,uint16,exact,representative,Streamed blocks of up to 64 samples
+bdp,uint32,exact,typed,Streamed blocks of up to 64 samples
+boh,sint8,exact,typed,Up to 4096 samples per frame
+boh,sint16,exact,typed,Up to 4096 samples per frame
+boh,sint32,exact,typed,Up to 4096 samples per frame
+boh,uint8,exact,typed,Up to 4096 samples per frame
+boh,uint16,exact,representative,Up to 4096 samples per frame
+boh,uint32,exact,typed,Up to 4096 samples per frame
+bol1,ieee_binary32,bounded,representative,Up to 64 samples per block; raw fallback
+ccsds121,uint8,exact,typed,Up to 4096 samples per frame; up to 64 blocks of 64 samples
+ccsds121,uint16,exact,representative,64-sample blocks; RSI 1; Basic k=0-13 or uncompressed; excludes Zero-Block and Second-Extension
+ccsds121,uint32,exact,typed,Up to 4096 samples per frame; up to 64 blocks of 64 samples
+hpez,ieee_binary32,bounded,representative,16x16 Q2; software-selected predictor schedule; ReMoZ container with AMD Zstd
+lz4,bfloat16,exact,typed,Up to 4096 bytes per frame (2048 samples)
+lz4,ieee_binary16,exact,typed,Up to 4096 bytes per frame (2048 samples)
+lz4,ieee_binary32,exact,typed,Up to 4096 bytes per frame (1024 samples)
+lz4,opaque_byte8,exact,representative,Raw LZ4 blocks in a ReMoZ frame; token selection can vary
+lz4,sint8,exact,typed,Up to 4096 bytes per frame (4096 samples)
+lz4,sint16,exact,typed,Up to 4096 bytes per frame (2048 samples)
+lz4,sint32,exact,typed,Up to 4096 bytes per frame (1024 samples)
+lz4,uint8,exact,typed,Up to 4096 bytes per frame (4096 samples)
+lz4,uint16,exact,typed,Up to 4096 bytes per frame (2048 samples)
+lz4,uint32,exact,typed,Up to 4096 bytes per frame (1024 samples)
+mgard,ieee_binary32,bounded,representative,64 uniform 1D samples; L-infinity error bound; ReMoZ container with AMD Zstd
+peh,sint8,bounded,typed,Up to 4096 samples per frame
+peh,sint16,bounded,typed,Up to 4096 samples per frame
+peh,sint32,bounded,typed,Up to 4096 samples per frame
+peh,uint8,bounded,typed,Up to 4096 samples per frame
+peh,uint16,bounded,representative,Up to 4096 samples per frame
+peh,uint32,bounded,typed,Up to 4096 samples per frame
+qsm,uint8,bounded,typed,Streamed blocks of up to 64 samples
+qsm,uint16,bounded,representative,Streamed blocks of up to 64 samples
+qsm,uint32,bounded,typed,Streamed blocks of up to 64 samples
+snappy,bfloat16,exact,typed,Up to 4096 bytes per frame (2048 samples)
+snappy,ieee_binary16,exact,typed,Up to 4096 bytes per frame (2048 samples)
+snappy,ieee_binary32,exact,typed,Up to 4096 bytes per frame (1024 samples)
+snappy,opaque_byte8,exact,representative,Raw Snappy tags in a ReMoZ frame; token selection can vary
+snappy,sint8,exact,typed,Up to 4096 bytes per frame (4096 samples)
+snappy,sint16,exact,typed,Up to 4096 bytes per frame (2048 samples)
+snappy,sint32,exact,typed,Up to 4096 bytes per frame (1024 samples)
+snappy,uint8,exact,typed,Up to 4096 bytes per frame (4096 samples)
+snappy,uint16,exact,typed,Up to 4096 bytes per frame (2048 samples)
+snappy,uint32,exact,typed,Up to 4096 bytes per frame (1024 samples)
+sperr,ieee_binary32,bounded,representative,16x16 PWE; SPERR v0.8.5 stream
+spm,sint8,exact,typed,Streamed blocks of up to 64 samples
+spm,sint16,exact,typed,Streamed blocks of up to 64 samples
+spm,sint32,exact,typed,Streamed blocks of up to 64 samples
+spm,uint8,exact,typed,Streamed blocks of up to 64 samples
+spm,uint16,exact,representative,Streamed blocks of up to 64 samples
+spm,uint32,exact,typed,Streamed blocks of up to 64 samples
+streamvbyte,uint16,exact,representative,Stream VByte control and data streams in a ReMoZ frame
+streamvbyte,uint32,exact,typed,Up to 4096 samples per frame
+sz3,ieee_binary32,bounded,typed,Up to 4096 samples per frame; AMD Zstd
+sz3,sint32,bounded,representative,Interpolation; up to 49 symbols and 32768 staged bytes; AMD Zstd (RFC 8878)
+szp,ieee_binary32,bounded,representative,SZp byte format for accepted frames; exact final error check
+szx,ieee_binary32,bounded,representative,SZx byte format for accepted frames; exact final error check
+zfp,sint32,exact,representative,Reversible 1D int32 file format
+zxi1,uint8,exact,typed,Streamed blocks of up to 64 samples
+zxi1,uint16,exact,representative,Streamed blocks of up to 64 samples
+zxi1,uint32,exact,typed,Streamed blocks of up to 64 samples

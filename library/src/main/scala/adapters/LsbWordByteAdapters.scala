@@ -1,8 +1,8 @@
 /*
  * ReMoZ | adapters | ByteStreamToLsbWord, LsbWordToByteStream
  *
- * Materializes each 64-bit LSB-first word as eight little-endian file bytes.
- * - Definitions: LsbWordToByteStream, ByteStreamToLsbWord, EmitLsbWordToByteStream.
+ * Serialize a 64-bit word as eight little-endian bytes, even for a short final word.
+ * The inverse rejects a frame that ends partway through a storage word.
  */
 
 package modularhwcomp.adapters

@@ -1,0 +1,133 @@
+target,datatype,fidelity,max_absolute_error,pattern,objective,constraint,top_k,portable_order,order,status
+u280,sint8,exact,,extrema,area,,10,spm:sint8;bdp:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;boh:sint8,PASS
+u280,sint8,exact,,sparse,area,,10,spm:sint8;bdp:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;boh:sint8,PASS
+u280,sint8,exact,,extrema,ratio,,10,boh:sint8;spm:sint8;bdp:sint8,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;spm:sint8;bdp:sint8,PASS
+u280,sint8,exact,,sparse,ratio,,10,spm:sint8;boh:sint8;bdp:sint8,spm:sint8;snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;bdp:sint8,PASS
+u280,sint8,bounded,1,extrema,area,,10,spm:sint8;bdp:sint8;peh:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;peh:sint8;boh:sint8,PASS
+u280,sint8,bounded,1,sparse,area,,10,spm:sint8;bdp:sint8;peh:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;peh:sint8;boh:sint8,PASS
+u280,sint8,bounded,1,extrema,ratio,,10,boh:sint8;spm:sint8;peh:sint8;bdp:sint8,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;spm:sint8;peh:sint8;bdp:sint8,PASS
+u280,sint8,bounded,1,sparse,ratio,,10,spm:sint8;boh:sint8;peh:sint8;bdp:sint8,spm:sint8;snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;peh:sint8;bdp:sint8,PASS
+u280,sint16,exact,,extrema,area,,10,spm:sint16;bdp:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;boh:sint16,PASS
+u280,sint16,exact,,sparse,area,,10,spm:sint16;bdp:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;boh:sint16,PASS
+u280,sint16,exact,,extrema,ratio,,10,boh:sint16;spm:sint16;bdp:sint16,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint16;spm:sint16;bdp:sint16,PASS
+u280,sint16,exact,,sparse,ratio,,10,spm:sint16;boh:sint16;bdp:sint16,snappy:opaque_byte8;spm:sint16;lz4:opaque_byte8;boh:sint16;bdp:sint16,PASS
+u280,sint16,bounded,1,extrema,area,,10,spm:sint16;bdp:sint16;peh:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;peh:sint16;boh:sint16,PASS
+u280,sint16,bounded,1,sparse,area,,10,spm:sint16;bdp:sint16;peh:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;peh:sint16;boh:sint16,PASS
+u280,sint16,bounded,1,extrema,ratio,,10,boh:sint16;peh:sint16;spm:sint16;bdp:sint16,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint16;peh:sint16;spm:sint16;bdp:sint16,PASS
+u280,sint16,bounded,1,sparse,ratio,,10,spm:sint16;boh:sint16;peh:sint16;bdp:sint16,snappy:opaque_byte8;spm:sint16;lz4:opaque_byte8;boh:sint16;peh:sint16;bdp:sint16,PASS
+u280,sint32,exact,,extrema,area,,10,spm:sint32;bdp:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32,PASS
+u280,sint32,exact,,sparse,area,,10,spm:sint32;bdp:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32,PASS
+u280,sint32,exact,,extrema,ratio,,10,boh:sint32;spm:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32,PASS
+u280,sint32,exact,,sparse,ratio,,10,spm:sint32;boh:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint32;zfp:sint32;bdp:sint32,PASS
+u280,sint32,bounded,1,extrema,area,,10,spm:sint32;bdp:sint32;peh:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32;peh:sint32,PASS
+u280,sint32,bounded,1,sparse,area,,10,spm:sint32;bdp:sint32;peh:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32;peh:sint32,PASS
+u280,sint32,bounded,1,extrema,ratio,,10,boh:sint32;peh:sint32;spm:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;peh:sint32;zfp:sint32;spm:sint32;bdp:sint32,PASS
+u280,sint32,bounded,1,sparse,ratio,,10,spm:sint32;boh:sint32;peh:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint32;zfp:sint32;peh:sint32;bdp:sint32,PASS
+u280,uint8,exact,,extrema,area,,10,spm:uint8;bdp:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:uint8;zxi1:uint8;boh:uint8,PASS
+u280,uint8,exact,,sparse,area,,10,spm:uint8;bdp:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:uint8;zxi1:uint8;boh:uint8,PASS
+u280,uint8,exact,,extrema,ratio,,10,boh:uint8;spm:uint8;bdp:uint8,snappy:opaque_byte8;lz4:opaque_byte8;boh:uint8;spm:uint8;bdp:uint8;zxi1:uint8,PASS
+u280,uint8,exact,,sparse,ratio,,10,spm:uint8;boh:uint8;bdp:uint8,spm:uint8;snappy:opaque_byte8;lz4:opaque_byte8;boh:uint8;bdp:uint8;zxi1:uint8,PASS
+u280,uint8,bounded,1,extrema,area,,10,spm:uint8;bdp:uint8;qsm:uint8;peh:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:uint8;zxi1:uint8;qsm:uint8;peh:uint8;boh:uint8,PASS
+u280,uint8,bounded,1,sparse,area,,10,spm:uint8;bdp:uint8;qsm:uint8;peh:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:uint8;zxi1:uint8;qsm:uint8;peh:uint8;boh:uint8,PASS
+u280,uint8,bounded,1,extrema,ratio,,10,qsm:uint8;boh:uint8;spm:uint8;bdp:uint8;peh:uint8,snappy:opaque_byte8;lz4:opaque_byte8;qsm:uint8;boh:uint8;spm:uint8;bdp:uint8;zxi1:uint8;peh:uint8,PASS
+u280,uint8,bounded,1,sparse,ratio,,10,spm:uint8;qsm:uint8;boh:uint8;peh:uint8;bdp:uint8,spm:uint8;snappy:opaque_byte8;qsm:uint8;lz4:opaque_byte8;boh:uint8;peh:uint8;bdp:uint8;zxi1:uint8,PASS
+u280,uint32,exact,,extrema,area,,10,spm:uint32;bdp:uint32;boh:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;boh:uint32,PASS
+u280,uint32,exact,,sparse,area,,10,spm:uint32;bdp:uint32;boh:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;boh:uint32,PASS
+u280,uint32,exact,,extrema,ratio,,10,boh:uint32;spm:uint32;bdp:uint32,lz4:opaque_byte8;snappy:opaque_byte8;boh:uint32;spm:uint32;bdp:uint32;zxi1:uint32,PASS
+u280,uint32,exact,,sparse,ratio,,10,spm:uint32;boh:uint32;bdp:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;boh:uint32;bdp:uint32;zxi1:uint32,PASS
+u280,uint32,bounded,1,extrema,area,,10,spm:uint32;bdp:uint32;peh:uint32;boh:uint32;qsm:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;peh:uint32;boh:uint32;qsm:uint32,PASS
+u280,uint32,bounded,1,sparse,area,,10,spm:uint32;bdp:uint32;peh:uint32;boh:uint32;qsm:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;peh:uint32;boh:uint32;qsm:uint32,PASS
+u280,uint32,bounded,1,extrema,ratio,,10,boh:uint32;qsm:uint32;spm:uint32;peh:uint32;bdp:uint32,lz4:opaque_byte8;snappy:opaque_byte8;boh:uint32;qsm:uint32;spm:uint32;peh:uint32;bdp:uint32;zxi1:uint32,PASS
+u280,uint32,bounded,1,sparse,ratio,,10,qsm:uint32;spm:uint32;boh:uint32;bdp:uint32;peh:uint32,qsm:uint32;lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;boh:uint32;bdp:uint32;peh:uint32;zxi1:uint32,PASS
+u280,uint32,exact,,sparse,,LUTs <= 0,10,,,PASS
+u280,uint32,exact,,sparse,,clock >= 251 MHz,10,,,PASS
+u280,uint32,exact,,sparse,,compression >= 1 Msamples/s,10,,,PASS
+u280,uint32,exact,,sparse,,frame capacity >= 4097,10,,,PASS
+v80,sint8,exact,,extrema,area,,10,spm:sint8;bdp:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;boh:sint8,PASS
+v80,sint8,exact,,sparse,area,,10,spm:sint8;bdp:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;boh:sint8,PASS
+v80,sint8,exact,,extrema,ratio,,10,boh:sint8;spm:sint8;bdp:sint8,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;spm:sint8;bdp:sint8,PASS
+v80,sint8,exact,,sparse,ratio,,10,spm:sint8;boh:sint8;bdp:sint8,spm:sint8;snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;bdp:sint8,PASS
+v80,sint8,bounded,1,extrema,area,,10,spm:sint8;bdp:sint8;peh:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;peh:sint8;boh:sint8,PASS
+v80,sint8,bounded,1,sparse,area,,10,spm:sint8;bdp:sint8;peh:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;peh:sint8;boh:sint8,PASS
+v80,sint8,bounded,1,extrema,ratio,,10,boh:sint8;spm:sint8;peh:sint8;bdp:sint8,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;spm:sint8;peh:sint8;bdp:sint8,PASS
+v80,sint8,bounded,1,sparse,ratio,,10,spm:sint8;boh:sint8;peh:sint8;bdp:sint8,spm:sint8;snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;peh:sint8;bdp:sint8,PASS
+v80,sint16,exact,,extrema,area,,10,spm:sint16;bdp:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;boh:sint16,PASS
+v80,sint16,exact,,sparse,area,,10,spm:sint16;bdp:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;boh:sint16,PASS
+v80,sint16,exact,,extrema,ratio,,10,boh:sint16;spm:sint16;bdp:sint16,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint16;spm:sint16;bdp:sint16,PASS
+v80,sint16,exact,,sparse,ratio,,10,spm:sint16;boh:sint16;bdp:sint16,snappy:opaque_byte8;spm:sint16;lz4:opaque_byte8;boh:sint16;bdp:sint16,PASS
+v80,sint16,bounded,1,extrema,area,,10,spm:sint16;bdp:sint16;peh:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;peh:sint16;boh:sint16,PASS
+v80,sint16,bounded,1,sparse,area,,10,spm:sint16;bdp:sint16;peh:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;peh:sint16;boh:sint16,PASS
+v80,sint16,bounded,1,extrema,ratio,,10,boh:sint16;peh:sint16;spm:sint16;bdp:sint16,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint16;peh:sint16;spm:sint16;bdp:sint16,PASS
+v80,sint16,bounded,1,sparse,ratio,,10,spm:sint16;boh:sint16;peh:sint16;bdp:sint16,snappy:opaque_byte8;spm:sint16;lz4:opaque_byte8;boh:sint16;peh:sint16;bdp:sint16,PASS
+v80,sint32,exact,,extrema,area,,10,spm:sint32;bdp:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32;boh:sint32,PASS
+v80,sint32,exact,,sparse,area,,10,spm:sint32;bdp:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32;boh:sint32,PASS
+v80,sint32,exact,,extrema,ratio,,10,boh:sint32;spm:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;boh:sint32;zfp:sint32;spm:sint32;bdp:sint32,PASS
+v80,sint32,exact,,sparse,ratio,,10,spm:sint32;boh:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint32;boh:sint32;zfp:sint32;bdp:sint32,PASS
+v80,sint32,bounded,1,extrema,area,,10,spm:sint32;bdp:sint32;peh:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32;peh:sint32;boh:sint32,PASS
+v80,sint32,bounded,1,sparse,area,,10,spm:sint32;bdp:sint32;peh:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32;peh:sint32;boh:sint32,PASS
+v80,sint32,bounded,1,extrema,ratio,,10,boh:sint32;peh:sint32;spm:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;boh:sint32;peh:sint32;zfp:sint32;spm:sint32;bdp:sint32,PASS
+v80,sint32,bounded,1,sparse,ratio,,10,spm:sint32;boh:sint32;peh:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint32;boh:sint32;zfp:sint32;peh:sint32;bdp:sint32,PASS
+v80,uint8,exact,,extrema,area,,10,spm:uint8;bdp:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;bdp:uint8;snappy:opaque_byte8;zxi1:uint8;boh:uint8,PASS
+v80,uint8,exact,,sparse,area,,10,spm:uint8;bdp:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;bdp:uint8;snappy:opaque_byte8;zxi1:uint8;boh:uint8,PASS
+v80,uint8,exact,,extrema,ratio,,10,boh:uint8;spm:uint8;bdp:uint8,snappy:opaque_byte8;lz4:opaque_byte8;boh:uint8;spm:uint8;bdp:uint8;zxi1:uint8,PASS
+v80,uint8,exact,,sparse,ratio,,10,spm:uint8;boh:uint8;bdp:uint8,spm:uint8;snappy:opaque_byte8;lz4:opaque_byte8;boh:uint8;bdp:uint8;zxi1:uint8,PASS
+v80,uint8,bounded,1,extrema,area,,10,spm:uint8;bdp:uint8;qsm:uint8;peh:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;bdp:uint8;snappy:opaque_byte8;zxi1:uint8;qsm:uint8;peh:uint8;boh:uint8,PASS
+v80,uint8,bounded,1,sparse,area,,10,spm:uint8;bdp:uint8;qsm:uint8;peh:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;bdp:uint8;snappy:opaque_byte8;zxi1:uint8;qsm:uint8;peh:uint8;boh:uint8,PASS
+v80,uint8,bounded,1,extrema,ratio,,10,qsm:uint8;boh:uint8;spm:uint8;bdp:uint8;peh:uint8,snappy:opaque_byte8;lz4:opaque_byte8;qsm:uint8;boh:uint8;spm:uint8;bdp:uint8;zxi1:uint8;peh:uint8,PASS
+v80,uint8,bounded,1,sparse,ratio,,10,spm:uint8;qsm:uint8;boh:uint8;peh:uint8;bdp:uint8,spm:uint8;snappy:opaque_byte8;qsm:uint8;lz4:opaque_byte8;boh:uint8;peh:uint8;bdp:uint8;zxi1:uint8,PASS
+v80,uint32,exact,,extrema,area,,10,spm:uint32;bdp:uint32;boh:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;boh:uint32,PASS
+v80,uint32,exact,,sparse,area,,10,spm:uint32;bdp:uint32;boh:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;boh:uint32,PASS
+v80,uint32,exact,,extrema,ratio,,10,boh:uint32;spm:uint32;bdp:uint32,lz4:opaque_byte8;snappy:opaque_byte8;boh:uint32;spm:uint32;bdp:uint32;zxi1:uint32,PASS
+v80,uint32,exact,,sparse,ratio,,10,spm:uint32;boh:uint32;bdp:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;boh:uint32;bdp:uint32;zxi1:uint32,PASS
+v80,uint32,bounded,1,extrema,area,,10,spm:uint32;bdp:uint32;peh:uint32;boh:uint32;qsm:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;peh:uint32;boh:uint32;qsm:uint32,PASS
+v80,uint32,bounded,1,sparse,area,,10,spm:uint32;bdp:uint32;peh:uint32;boh:uint32;qsm:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;peh:uint32;boh:uint32;qsm:uint32,PASS
+v80,uint32,bounded,1,extrema,ratio,,10,boh:uint32;qsm:uint32;spm:uint32;peh:uint32;bdp:uint32,lz4:opaque_byte8;snappy:opaque_byte8;boh:uint32;qsm:uint32;spm:uint32;peh:uint32;bdp:uint32;zxi1:uint32,PASS
+v80,uint32,bounded,1,sparse,ratio,,10,qsm:uint32;spm:uint32;boh:uint32;bdp:uint32;peh:uint32,qsm:uint32;lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;boh:uint32;bdp:uint32;peh:uint32;zxi1:uint32,PASS
+v80,uint32,exact,,sparse,,LUTs <= 0,10,,,PASS
+v80,uint32,exact,,sparse,,clock >= 251 MHz,10,,,PASS
+v80,uint32,exact,,sparse,,compression >= 1 Msamples/s,10,,,PASS
+v80,uint32,exact,,sparse,,frame capacity >= 4097,10,,,PASS
+zcu104,sint8,exact,,extrema,area,,10,spm:sint8;bdp:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;boh:sint8,PASS
+zcu104,sint8,exact,,sparse,area,,10,spm:sint8;bdp:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;boh:sint8,PASS
+zcu104,sint8,exact,,extrema,ratio,,10,boh:sint8;spm:sint8;bdp:sint8,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;spm:sint8;bdp:sint8,PASS
+zcu104,sint8,exact,,sparse,ratio,,10,spm:sint8;boh:sint8;bdp:sint8,spm:sint8;snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;bdp:sint8,PASS
+zcu104,sint8,bounded,1,extrema,area,,10,spm:sint8;bdp:sint8;peh:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;peh:sint8;boh:sint8,PASS
+zcu104,sint8,bounded,1,sparse,area,,10,spm:sint8;bdp:sint8;peh:sint8;boh:sint8,spm:sint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:sint8;peh:sint8;boh:sint8,PASS
+zcu104,sint8,bounded,1,extrema,ratio,,10,boh:sint8;spm:sint8;peh:sint8;bdp:sint8,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;spm:sint8;peh:sint8;bdp:sint8,PASS
+zcu104,sint8,bounded,1,sparse,ratio,,10,spm:sint8;boh:sint8;peh:sint8;bdp:sint8,spm:sint8;snappy:opaque_byte8;lz4:opaque_byte8;boh:sint8;peh:sint8;bdp:sint8,PASS
+zcu104,sint16,exact,,extrema,area,,10,spm:sint16;bdp:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;boh:sint16,PASS
+zcu104,sint16,exact,,sparse,area,,10,spm:sint16;bdp:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;boh:sint16,PASS
+zcu104,sint16,exact,,extrema,ratio,,10,boh:sint16;spm:sint16;bdp:sint16,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint16;spm:sint16;bdp:sint16,PASS
+zcu104,sint16,exact,,sparse,ratio,,10,spm:sint16;boh:sint16;bdp:sint16,snappy:opaque_byte8;spm:sint16;lz4:opaque_byte8;boh:sint16;bdp:sint16,PASS
+zcu104,sint16,bounded,1,extrema,area,,10,spm:sint16;bdp:sint16;peh:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;peh:sint16;boh:sint16,PASS
+zcu104,sint16,bounded,1,sparse,area,,10,spm:sint16;bdp:sint16;peh:sint16;boh:sint16,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint16;bdp:sint16;peh:sint16;boh:sint16,PASS
+zcu104,sint16,bounded,1,extrema,ratio,,10,boh:sint16;peh:sint16;spm:sint16;bdp:sint16,snappy:opaque_byte8;lz4:opaque_byte8;boh:sint16;peh:sint16;spm:sint16;bdp:sint16,PASS
+zcu104,sint16,bounded,1,sparse,ratio,,10,spm:sint16;boh:sint16;peh:sint16;bdp:sint16,snappy:opaque_byte8;spm:sint16;lz4:opaque_byte8;boh:sint16;peh:sint16;bdp:sint16,PASS
+zcu104,sint32,exact,,extrema,area,,10,spm:sint32;bdp:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32;boh:sint32,PASS
+zcu104,sint32,exact,,sparse,area,,10,spm:sint32;bdp:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32;boh:sint32,PASS
+zcu104,sint32,exact,,extrema,ratio,,10,boh:sint32;spm:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;boh:sint32;zfp:sint32;spm:sint32;bdp:sint32,PASS
+zcu104,sint32,exact,,sparse,ratio,,10,spm:sint32;boh:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint32;boh:sint32;zfp:sint32;bdp:sint32,PASS
+zcu104,sint32,bounded,1,extrema,area,,10,spm:sint32;bdp:sint32;peh:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32;peh:sint32;boh:sint32,PASS
+zcu104,sint32,bounded,1,sparse,area,,10,spm:sint32;bdp:sint32;peh:sint32;boh:sint32,lz4:opaque_byte8;snappy:opaque_byte8;zfp:sint32;spm:sint32;bdp:sint32;peh:sint32;boh:sint32,PASS
+zcu104,sint32,bounded,1,extrema,ratio,,10,boh:sint32;peh:sint32;spm:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;boh:sint32;peh:sint32;zfp:sint32;spm:sint32;bdp:sint32,PASS
+zcu104,sint32,bounded,1,sparse,ratio,,10,spm:sint32;boh:sint32;peh:sint32;bdp:sint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:sint32;boh:sint32;zfp:sint32;peh:sint32;bdp:sint32,PASS
+zcu104,uint8,exact,,extrema,area,,10,spm:uint8;bdp:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:uint8;zxi1:uint8;boh:uint8,PASS
+zcu104,uint8,exact,,sparse,area,,10,spm:uint8;bdp:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:uint8;zxi1:uint8;boh:uint8,PASS
+zcu104,uint8,exact,,extrema,ratio,,10,boh:uint8;spm:uint8;bdp:uint8,snappy:opaque_byte8;lz4:opaque_byte8;boh:uint8;spm:uint8;bdp:uint8;zxi1:uint8,PASS
+zcu104,uint8,exact,,sparse,ratio,,10,spm:uint8;boh:uint8;bdp:uint8,spm:uint8;snappy:opaque_byte8;lz4:opaque_byte8;boh:uint8;bdp:uint8;zxi1:uint8,PASS
+zcu104,uint8,bounded,1,extrema,area,,10,spm:uint8;bdp:uint8;qsm:uint8;peh:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:uint8;zxi1:uint8;qsm:uint8;peh:uint8;boh:uint8,PASS
+zcu104,uint8,bounded,1,sparse,area,,10,spm:uint8;bdp:uint8;qsm:uint8;peh:uint8;boh:uint8,spm:uint8;lz4:opaque_byte8;snappy:opaque_byte8;bdp:uint8;zxi1:uint8;qsm:uint8;peh:uint8;boh:uint8,PASS
+zcu104,uint8,bounded,1,extrema,ratio,,10,qsm:uint8;boh:uint8;spm:uint8;bdp:uint8;peh:uint8,snappy:opaque_byte8;lz4:opaque_byte8;qsm:uint8;boh:uint8;spm:uint8;bdp:uint8;zxi1:uint8;peh:uint8,PASS
+zcu104,uint8,bounded,1,sparse,ratio,,10,spm:uint8;qsm:uint8;boh:uint8;peh:uint8;bdp:uint8,spm:uint8;snappy:opaque_byte8;qsm:uint8;lz4:opaque_byte8;boh:uint8;peh:uint8;bdp:uint8;zxi1:uint8,PASS
+zcu104,uint32,exact,,extrema,area,,10,spm:uint32;bdp:uint32;boh:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;boh:uint32,PASS
+zcu104,uint32,exact,,sparse,area,,10,spm:uint32;bdp:uint32;boh:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;boh:uint32,PASS
+zcu104,uint32,exact,,extrema,ratio,,10,boh:uint32;spm:uint32;bdp:uint32,lz4:opaque_byte8;snappy:opaque_byte8;boh:uint32;spm:uint32;bdp:uint32;zxi1:uint32,PASS
+zcu104,uint32,exact,,sparse,ratio,,10,spm:uint32;boh:uint32;bdp:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;boh:uint32;bdp:uint32;zxi1:uint32,PASS
+zcu104,uint32,bounded,1,extrema,area,,10,spm:uint32;bdp:uint32;peh:uint32;boh:uint32;qsm:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;peh:uint32;boh:uint32;qsm:uint32,PASS
+zcu104,uint32,bounded,1,sparse,area,,10,spm:uint32;bdp:uint32;peh:uint32;boh:uint32;qsm:uint32,lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;bdp:uint32;zxi1:uint32;peh:uint32;boh:uint32;qsm:uint32,PASS
+zcu104,uint32,bounded,1,extrema,ratio,,10,boh:uint32;qsm:uint32;spm:uint32;peh:uint32;bdp:uint32,lz4:opaque_byte8;snappy:opaque_byte8;boh:uint32;qsm:uint32;spm:uint32;peh:uint32;bdp:uint32;zxi1:uint32,PASS
+zcu104,uint32,bounded,1,sparse,ratio,,10,qsm:uint32;spm:uint32;boh:uint32;bdp:uint32;peh:uint32,qsm:uint32;lz4:opaque_byte8;snappy:opaque_byte8;spm:uint32;boh:uint32;bdp:uint32;peh:uint32;zxi1:uint32,PASS
+zcu104,uint32,exact,,sparse,,LUTs <= 0,10,,,PASS
+zcu104,uint32,exact,,sparse,,clock >= 251 MHz,10,,,PASS
+zcu104,uint32,exact,,sparse,,compression >= 1 Msamples/s,10,,,PASS
+zcu104,uint32,exact,,sparse,,frame capacity >= 4097,10,,,PASS

@@ -1,9 +1,9 @@
 /*
  * ReMoZ | coding | RiceUnaryQuotientDecoder, RiceUnaryQuotientEncoder
  *
- * Serializes a bounded frame of Rice quotients as MSB-first unary fields.
- * - Definitions: RiceUnaryQuotientEncoder, RiceUnaryQuotientDecoder,
- *   EmitRiceUnaryQuotientEncoderUInt16B63K13.
+ * Encode quotient q as q zeros followed by a one.
+ * - The decoder counts zeros until it accepts the terminating one.
+ * - The frame count and Rice parameter k bound the accepted sequence.
  */
 
 package modularhwcomp.coding

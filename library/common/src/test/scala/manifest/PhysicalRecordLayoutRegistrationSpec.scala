@@ -266,7 +266,7 @@ class PhysicalRecordLayoutRegistrationSpec extends AnyFlatSpec {
 
   it should "emit identical datapath Verilog with and without strict layout metadata" in {
     def emit(checked: Boolean): String = (new ChiselStage).emitVerilog(new MetadataCostHarness(checked),
-      Array("--target-dir", s"../evaluation/results/r70_contributor_record_extension_20261004/rtl_$checked"))
+      Array("--target-dir", s"../evaluation/results/r70_contributor_record_extension/rtl_$checked"))
       .linesIterator.map(_.replaceAll("//.*$", "").trim).filter(_.nonEmpty).mkString("\n")
     assert(emit(checked = true) == emit(checked = false),
       "strict contributor schema metadata changed emitted datapath Verilog")

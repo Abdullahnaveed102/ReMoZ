@@ -1,8 +1,8 @@
 /*
  * ReMoZ | prediction | BlockDeltaZigZagDecoder, BlockDeltaZigZagEncoder
  *
- * Converts a bounded sample block into restartable first-order delta codes.
- * - Definitions: BlockDeltaZigZagEncoder, BlockDeltaZigZagDecoder.
+ * Keep the first sample as the block anchor and ZigZag-encode adjacent differences.
+ * The decoder restarts at each anchor and checks the reconstructed sample range.
  */
 
 package modularhwcomp.coding

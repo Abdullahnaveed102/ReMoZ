@@ -152,7 +152,7 @@ class Binary64ToSignedInt64RnePipelinedSpec extends AnyFlatSpec
       assert(sent == 64 && received == 64)
       assert(cycles == 67 && first == 4, s"cycles=$cycles first=$first")
       val output = Paths.get(
-        "../evaluation/results/step2_binary64_rne_converter_architecture_study_20260929/standalone_candidate_cycles.csv")
+        "../evaluation/results/step2_binary64_rne_converter_architecture_study/standalone_candidate_cycles.csv")
         .toAbsolutePath.normalize()
       Files.createDirectories(output.getParent)
       Files.write(output, (

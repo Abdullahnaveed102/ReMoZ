@@ -1,9 +1,9 @@
 /*
  * ReMoZ | adapters | Binary64ToSignedInt64Rne, UnsignedInt64ToBinary64Rne
  *
- * One raw IEEE-binary64 operand for checked nearest-even conversion.
- * - Definitions: Binary64ToSignedInt64RneRequest, Binary64ToSignedInt64RneResult,
- *   Binary64ToSignedInt64Rne.
+ * Round to nearest, breaking ties toward the even result.
+ * - Convert binary64 to a signed 64-bit integer with a range check.
+ * - Convert an unsigned 64-bit integer to binary64.
  */
 
 package modularhwcomp.adapters

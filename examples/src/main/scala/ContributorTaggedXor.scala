@@ -1,8 +1,8 @@
 /*
  * ReMoZ | experiments | ContributorTaggedXor
  *
- * Held-out contributor example of a new record and an exact inverse.
- * - Methods: payload, layout, layouts.
+ * Register a tagged record and connect an XOR transform to its inverse.
+ * Only active lanes change. The frame tag and lane count pass through unchanged.
  */
 
 package modularhwcomp.experiments
@@ -14,14 +14,14 @@ import modularhwcomp.manifest.registry._
 import modularhwcomp.manifest.schema._
 
 /**
-  * Held-out contributor example of a new record and an exact inverse.
+  * Frame metadata shared by the plain and masked records.
   *
-  * The XOR transform is intentionally small and is not a compression algorithm.
-  * Its purpose is to demonstrate that a contributor can describe a nested,
-  * lane-aware record, publish reciprocal native contracts, and connect real
-  * ports under strict field checking without adding a core schema switch case.
-  * The layout descriptor and registry are pure metadata; this datapath is
-  * stateless and all forwarding logic comes from the transform itself.
+  * The two records have the same bit layout. Separate payload names let the
+  * connection checker distinguish masked values from plain ones. The registry
+  * below describes both layouts without adding a case to the library schema.
+  *
+  * The mask is a parameter of the contract, so a decoder with the wrong mask
+  * cannot connect just because its port widths match.
   */
 class ContributorTaggedXorTag extends Bundle {
   val frameId = UInt(16.W)

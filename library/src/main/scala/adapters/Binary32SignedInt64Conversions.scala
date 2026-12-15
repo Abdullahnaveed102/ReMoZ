@@ -1,9 +1,9 @@
 /*
  * ReMoZ | adapters | Binary32ToSignedInt64Rna, SignedInt64ToBinary32Rne
  *
- * One raw IEEE-binary32 operand for signed-int64 nearest-away conversion.
- * - Definitions: Binary32ToSignedInt64RnaRequest, Binary32ToSignedInt64RnaResult,
- *   Binary32ToSignedInt64Rna.
+ * Convert between binary32 and signed 64-bit integers.
+ * - Float to integer: round ties away from zero and check the range.
+ * - Integer to float: round ties to even and report IEEE exceptions.
  */
 
 package modularhwcomp.adapters

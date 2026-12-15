@@ -1,9 +1,9 @@
 /*
  * ReMoZ | coding | RiceFixedRemainderDecoder, RiceFixedRemainderEncoder
  *
- * Serializes canonical Rice remainders as fixed-k MSB-first fields.
- * - Definitions: RiceFixedRemainderEncoder, RiceFixedRemainderDecoder,
- *   EmitRiceFixedRemainderEncoderUInt16B63K13.
+ * Encode and decode Rice remainders as k-bit fields, most significant bit first.
+ * - At k = 0 the encoder checks for zeros but emits no payload bits.
+ * - The decoder uses the configured count to restore those zeros.
  */
 
 package modularhwcomp.coding

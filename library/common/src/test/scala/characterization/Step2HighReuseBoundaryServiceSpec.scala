@@ -228,7 +228,7 @@ class Step2HighReuseBoundaryServiceSpec
     }
     val root = Paths.get(System.getProperty("user.dir")).getParent
     val output = root.resolve(
-      "evaluation/results/step2_high_reuse_boundary_service_20260929")
+      "evaluation/results/step2_high_reuse_boundary_service")
     Files.createDirectories(output)
     Files.write(output.resolve("cycle_results.csv"),
       (header +: lines).mkString("\n").concat("\n")

@@ -1,9 +1,9 @@
 /*
  * ReMoZ | adapters | FramedCodeToSampleAdapter, FramedSampleToCodeAdapter
  *
- * Exact one-lane envelope conversion from algorithmic codes to scalar bits.
- * - Definitions: FramedCodeToSampleAdapter, FramedSampleToCodeAdapter,
- *   EmitFramedCodeToSampleAdapterFp32.
+ * Pass a single lane between code and sample streams.
+ * - Copy the bits, count and frame markers without numeric conversion.
+ * - Hold the output steady while the receiver stalls.
  */
 
 package modularhwcomp.adapters

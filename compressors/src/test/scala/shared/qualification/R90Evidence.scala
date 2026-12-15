@@ -16,7 +16,7 @@ import scala.jdk.CollectionConverters._
 /** Campaign-only evidence; never overwrites older qualification artifacts. */
 object R90Evidence {
   val root: Path = Paths.get("..").toAbsolutePath.normalize()
-  val campaign: Path = root.resolve("evaluation/results/r90_datatype_expansion_20261008")
+  val campaign: Path = root.resolve("evaluation/results/r90_datatype_expansion")
   private def quote(value: String): String = "\"" + value.replace("\\", "\\\\")
     .replace("\"", "\\\"").replace("\n", "\\n") + "\""
   private def sha(bytes: Array[Byte]): String = MessageDigest.getInstance("SHA-256")

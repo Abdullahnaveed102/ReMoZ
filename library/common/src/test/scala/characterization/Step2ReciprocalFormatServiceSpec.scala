@@ -463,7 +463,7 @@ class Step2ReciprocalFormatServiceSpec
     }
     val root = Paths.get(System.getProperty("user.dir")).getParent
     val output = root.resolve(
-      "evaluation/results/step2_reciprocal_format_service_20260929")
+      "evaluation/results/step2_reciprocal_format_service")
     Files.createDirectories(output)
     Files.write(output.resolve("cycle_results.csv"),
       (header +: lines).mkString("\n").concat("\n")

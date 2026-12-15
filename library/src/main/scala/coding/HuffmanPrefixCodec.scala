@@ -1,8 +1,8 @@
 /*
  * ReMoZ | coding | HuffmanPrefixDecoder, HuffmanPrefixEncoder
  *
- * Shared synthesizable validity checks for explicit bounded prefix codebooks.
- * - Method: valid.
+ * Encode framed symbols one bit at a time, most significant bit first.
+ * The decoder rejects impossible prefixes and checks the final symbol boundary.
  */
 
 package modularhwcomp.coding

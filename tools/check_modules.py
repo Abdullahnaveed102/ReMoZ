@@ -1,7 +1,7 @@
 """ReMoZ | Run the module tests listed in library/tests.csv.
 
-Filter by suite name or run the full index. The report separates passing
-tests, failures and tests that need an external fixture.
+Choose a public module, filter suites by name or run the full index.
+Shared suites run in full. The report lists missing external inputs separately.
 """
 import argparse
 from collections import defaultdict
@@ -21,24 +21,35 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--jobs", type=int, choices=range(1, 7), default=1)
     p.add_argument("--output", type=Path, required=True, help="Fresh report directory")
-    p.add_argument("--filter", default=".", help="Regular expression on fully qualified suite")
+    select = p.add_mutually_exclusive_group()
+    select.add_argument("--module", help="Exact module name from library/modules.csv")
+    select.add_argument("--filter", help="Regular expression on fully qualified suite")
     args = p.parse_args()
-    snapshot = remoz.fingerprint(remoz.sources())
-    args.output.mkdir(parents=True, exist_ok=False)
+    suites = None
+    if args.module is not None:
+        with (remoz.ROOT / "library/modules.csv").open() as stream:
+            index = {row["module"]: row["test_suites"] for row in csv.DictReader(stream)}
+        if args.module not in index:
+            p.error("Unknown module. See library/modules.csv.")
+        suites = set(index[args.module].split(";"))
     jobs = defaultdict(list)
     external = []
     with (remoz.ROOT/"library/tests.csv").open() as f:
         for row in csv.DictReader(f):
             suite, name = row["suite"], row["test"]
-            if not re.search(args.filter, suite):
+            if suites is not None and suite not in suites:
                 continue
-            if "official HPEZ" in name and not os.environ.get("REMOZ_HPEZ_TRACE"):
+            if args.filter and not re.search(args.filter, suite):
+                continue
+            if row["inputs"] == "HPEZ trace" and not os.environ.get("REMOZ_HPEZ_TRACE"):
                 external.append([suite, name])
                 continue
-            isolated = name if row["execution"] == "isolate" else ""
+            isolated = name if row["run_mode"] == "isolated" else ""
             jobs[suite, isolated].append(name)
     if not jobs:
         p.error("No runnable tests matched")
+    snapshot = remoz.fingerprint(remoz.sources())
+    args.output.mkdir(parents=True, exist_ok=False)
 
     def run(item):
         index, ((suite, _), tests) = item

@@ -2,9 +2,9 @@
  * ReMoZ | quantization | FramedBinary32LinearDequantizerRne,
  *   FramedBinary32LinearQuantizerRna
  *
- * Positive binary32 quantum held for one fixed-size coefficient frame.
- * - Definitions: Binary32LinearFrameCommand, FramedBinary32LinearQuantizerRna,
- *   FramedBinary32LinearDequantizerRne.
+ * Use one positive binary32 step for a fixed-size frame.
+ * - The quantizer maps coefficients to signed 64-bit indices.
+ * - The inverse checks frame markers and reports arithmetic overflow.
  */
 
 package modularhwcomp.quantization

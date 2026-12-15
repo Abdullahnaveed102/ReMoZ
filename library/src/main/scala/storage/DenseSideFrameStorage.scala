@@ -1,9 +1,9 @@
 /*
  * ReMoZ | storage | DenseSideFrameReader, DenseSideFrameWriter
  *
- * Collects one bounded dense stream and its ordered conditional side stream.
- * - Definitions: DenseSideFrameWriter, DenseSideFrameReader,
- *   DenseSideFrameReaderEagerCapture.
+ * Store a dense stream with an optional side value for each entry.
+ * - The writer derives the side count from the dense entries.
+ * - After metadata, the reader can advance the two streams independently.
  */
 
 package modularhwcomp.storage

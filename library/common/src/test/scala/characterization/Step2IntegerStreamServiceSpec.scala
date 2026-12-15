@@ -276,7 +276,7 @@ class Step2IntegerStreamServiceSpec
     }
     val root = Paths.get(System.getProperty("user.dir")).getParent
     val output = root.resolve(
-      "evaluation/results/step2_integer_stream_service_20260929")
+      "evaluation/results/step2_integer_stream_service")
     Files.createDirectories(output)
     Files.write(output.resolve("cycle_results.csv"),
       (header +: lines).mkString("\n").concat("\n")

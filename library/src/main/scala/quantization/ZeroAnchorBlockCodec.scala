@@ -1,9 +1,9 @@
 /*
  * ReMoZ | quantization | ZeroAnchorBlockDequantizer, ZeroAnchorBlockQuantizer
  *
- * Reusable unsigned absolute-error quantizer anchored at zero.
- * - Definitions: ZeroAnchorBlockQuantizer, ZeroAnchorBlockDequantizer,
- *   EmitZeroAnchorBlockQuantizerUInt16.
+ * Quantize unsigned samples with absolute error bound E.
+ * - Assign each sample to the nearest multiple of 2E + 1.
+ * - Clamp the reconstructed value to the largest representable sample.
  */
 
 package modularhwcomp.quantization

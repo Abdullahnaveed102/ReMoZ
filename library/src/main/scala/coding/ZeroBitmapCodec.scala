@@ -1,9 +1,9 @@
 /*
  * ReMoZ | coding | ZeroBitmapCompactor, ZeroBitmapJoiner, ZeroBitmapSplitter
  *
- * Stably compacts the nonzero values of a retained block without choosing an external
- * encoding mode.
- * - Definitions: ZeroBitmapCompactor, ZeroBitmapSplitter, ZeroBitmapJoiner.
+ * Separate nonzero values from their positions without changing their order.
+ * - The compactor leaves the storage mode to the caller.
+ * - The splitter chooses raw or bitmap storage; the joiner restores the block.
  */
 
 package modularhwcomp.coding

@@ -1,9 +1,9 @@
 /*
  * ReMoZ | experiments | NativeContractCompositionExamples
  *
- * Exact integer block delta path through the generic serial pack/unpack pair.
- * - Definitions: NativeFloatingSortableKeyRoundTrip, NativePackedBlockDeltaRoundTrip,
- *   NativeLsbStorageNormalization.
+ * - Recover floating-point bit patterns from sortable keys.
+ * - Reconstruct integer blocks from packed deltas.
+ * - Convert 64-bit words to bytes and back, including a partial final word.
  */
 
 package modularhwcomp.experiments
@@ -37,10 +37,10 @@ import modularhwcomp.manifest.schema.PortDirection
 import modularhwcomp.protocol.{LsbBitWord, SampleBeat, SampleBlock, StreamStatus}
 
 /**
-  * Small, independently usable compositions that exercise the publication
-  * contract at real Chisel boundaries. They are not new compressors: each one
-  * proves a distinct reusable interface style with the same checked operation
-  * that creates the physical wire.
+  * ledger.connect checks both declarations and wires the ports. The parent
+  * accounts for the remaining ports before calling seal().
+  * Start with the floating-point pair: it has just one internal link.
+  * The other two examples also route error signals to the parent.
   */
 
 /** Exact framed floating stored-bit -> sortable-key -> stored-bit path. */

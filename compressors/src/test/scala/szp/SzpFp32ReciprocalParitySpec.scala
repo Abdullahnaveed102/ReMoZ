@@ -19,12 +19,11 @@ import scala.util.Random
 
 /** Whole-codec byte parity where binary32 and binary64 reciprocals disagree.
   *
-  * Independently obtained from the pinned upstream C library through
-  * checked_szp_upstream in evaluation/tests/test_szp_fp32_reference_profile.py.
-  * Its checked allocation preflight runs before the native entry point.
+  * The expected bytes come from the upstream C library, independent of
+  * the Scala implementation. The reference driver checked allocation
+  * sizes before calling the native encoder.
   * Upstream commit: 5d15dc3794e94ab2657cd14ef675bff6d44af1ed.
   * Library SHA256: 3ab2abf6f0e91178c896ccbb4bef878d2d036c763c99c67c3fe90b40c4a31bb3.
-  * Evidence: evaluation/results/r81_szp_fp32_alignment_20261005/software_alignment_evidence.json.
   *
   * Source words repeat [E, 2E, -E, -2E], E=0x3a83126f, for 70 samples.
   * The upstream indices repeat [0, 1, 0, -1], so every exact reconstruction

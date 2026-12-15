@@ -17,8 +17,8 @@ import modularhwcomp.protocol._
 /**
   * Complete PEH1 forward baseline that always emits the Huffman representation.
   *
-  * This is a deliberately narrow paper baseline, not a replacement for the
-  * adaptive production compressor. It reuses the production mapper, addressed
+  * Unlike the adaptive compressor, this variant never switches encoding
+  * modes. It reuses the same mapper, addressed
   * mapped-frame store, shared Huffman artifact scheduler, header builder,
   * Huffman payload assembler, file framing, and byte packing. Raw-sample
   * retention, raw and fixed payload serializers, and the adaptive candidate

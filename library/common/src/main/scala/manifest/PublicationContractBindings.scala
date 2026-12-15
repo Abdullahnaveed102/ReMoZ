@@ -780,8 +780,8 @@ object QuantizationArithmeticPublicationBindings {
 /**
   * Exact publication bindings for the selected-codec adapter boundary slice.
   *
-  * Each source type is bound at the production profile that caused it to enter
-  * the paper-facing scope.  Exact representation pairs retain inverse and graph
+  * Each source type uses the profile instantiated by its compressor.
+  * Exact representation pairs retain inverse and graph
   * semantics; numeric conversions that round or restrict their input domain
   * remain deliberately one-way and are not advertised as reciprocal codecs.
   */
@@ -1336,10 +1336,9 @@ object HuffmanOwnedPathPublicationBindings {
 }
 
 /**
-  * Exact publication bindings for the remaining selected-codec coding and
-  * entropy source types. The profiles below are not synthetic examples: they
-  * are the retained UInt16 BOH/SZ3, PEH1, HPEZ FP32-Q2, and zfp instances that
-  * caused each generic implementation to enter the paper-facing inventory.
+  * Coding and entropy bindings for the UInt16 BOH/SZ3, PEH1, HPEZ FP32-Q2
+  * and zfp instances. Each binding records the parameters of the module
+  * used in the corresponding pipeline.
   */
 object CodingEntropyCompletionPublicationBindings {
   private val coding = "coding/"

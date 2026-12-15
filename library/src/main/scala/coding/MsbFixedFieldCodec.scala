@@ -1,8 +1,8 @@
 /*
  * ReMoZ | coding | MsbFixedFieldPacker, MsbFixedFieldParser
  *
- * Packs ordered fixed-width fields into canonical MSB-first scalar bytes.
- * - Definitions: MsbFixedFieldPacker, MsbFixedFieldParser, EmitMsbFixedFieldPacker1x32.
+ * Pack and parse fixed-width fields from the high end of each byte.
+ * Fields never cross byte boundaries. Unused low slots in the last byte are zero.
  */
 
 package modularhwcomp.coding

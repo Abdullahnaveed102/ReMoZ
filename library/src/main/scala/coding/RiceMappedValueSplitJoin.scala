@@ -1,9 +1,9 @@
 /*
  * ReMoZ | coding | RiceMappedValueJoiner, RiceMappedValueSplitter
  *
- * Splits a bounded frame of unsigned mapped values into Rice quotients and remainders.
- * - Definitions: RiceMappedValueSplitter, RiceMappedValueJoiner,
- *   EmitRiceMappedValueSplitterUInt16B63K13.
+ * Split a mapped residual into its Rice quotient and remainder.
+ * - Each output can stall independently without losing its partner.
+ * - The joiner checks both frame markers and ranges before reconstructing the value.
  */
 
 package modularhwcomp.coding

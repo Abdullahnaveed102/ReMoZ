@@ -14,9 +14,8 @@ import modularhwcomp.manifest.registry.{
 }
 
 /**
-  * Dated, additive public-binding scope for the two HPEZ-used format helpers.
-  * The September 20 registry and its canonical TSV remain immutable so that
-  * earlier paper experiments can always be replayed against their own scope.
+  * Add the two HPEZ format helpers without modifying the base registry
+  * or its canonical TSV. Both versions remain available for replay.
   */
 object PublicationContractBindings20260923 {
   val bindings: Vector[PublicationContractBinding] =

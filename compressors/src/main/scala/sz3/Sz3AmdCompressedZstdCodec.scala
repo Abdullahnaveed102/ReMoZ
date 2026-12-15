@@ -555,7 +555,7 @@ object EmitSz3AmdCompressedZstdDecompressor64 extends App {
   )
 }
 
-/** Emit the paper's bounded 4,096-sample, 49-symbol SZ3 profile. */
+/** Emit the bounded SZ3 profile with up to 4,096 samples and 49 symbols. */
 object EmitSz3AmdCompressedZstdCompressor4096 extends App {
   (new chisel3.stage.ChiselStage).emitVerilog(
     new Sz3AmdCompressedZstdCompressor(

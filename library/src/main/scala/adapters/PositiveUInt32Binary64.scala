@@ -1,9 +1,9 @@
 /*
  * ReMoZ | adapters | PositiveBinary64ToUInt32, PositiveUInt32ToBinary64
  *
- * Converts a positive UInt32 to its exact IEEE-754 binary64 bit pattern.
- * - Definitions: PositiveUInt32ToBinary64, PositiveBinary64ToUInt32,
- *   EmitPositiveUInt32ToBinary64.
+ * Convert a positive UInt32 to binary64 and back without rounding.
+ * - Zero is invalid in both directions.
+ * - The inverse accepts only values that re-encode to the original bits.
  */
 
 package modularhwcomp.adapters

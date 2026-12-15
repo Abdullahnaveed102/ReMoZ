@@ -1,9 +1,9 @@
 /*
  * ReMoZ | quantization | Binary32LinearDequantizerRne, Binary32LinearQuantizerRna
  *
- * One binary32 coefficient and positive binary32 quantum.
- * - Definitions: Binary32LinearQuantizerRnaRequest, Binary32LinearQuantizerRnaResult,
- *   Binary32LinearQuantizerRna.
+ * Quantize a binary32 coefficient using a positive binary32 step.
+ * - Round the binary32 quotient to a signed integer, with ties away from zero.
+ * - Convert the index back to binary32 before multiplying by the step.
  */
 
 package modularhwcomp.quantization
