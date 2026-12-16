@@ -17,7 +17,7 @@ across **65 codec and datatype combinations**.
 | [compressors/](compressors/README.md) | Choose a codec and datatype, then find the encoder and decoder. |
 | [tools/](tools/README.md) | Build the library, run tests, compare configurations and export Verilog. |
 | [project/](project/build.properties) | The sbt version for opening [build.sbt](build.sbt) in an IDE. |
-| [artifact_evaluation/](artifact_evaluation/README.md) | Check the FPGA 2027 results or run individual experiments. |
+| [artifact_evaluation/](artifact_evaluation/README.md) | Check the FPGA 2027 results or run individual experiments. [Zenodo archive (v1.0.0)](https://doi.org/10.5281/zenodo.25282102) |
 
 ## Getting started
 
